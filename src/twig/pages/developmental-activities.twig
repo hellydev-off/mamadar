@@ -1,0 +1,134 @@
+{% extends 'layouts/base.twig' %}
+
+{% block title %}Развивающие занятия для дошкольников в Выборгском районе — {{ siteName }}{% endblock %}
+
+{% block bodyClass %}page-developmental-activities{% endblock %}
+
+{% block content %}
+<section class="da">
+  <div class="container">
+
+    <div class="ss-breadcrumbs">
+      <a href="/" class="ss-breadcrumbs__link">Главная</a>
+      <span class="ss-breadcrumbs__sep">»</span>
+      <span class="ss-breadcrumbs__current">Развивающие занятия для дошкольников в Выборгском районе</span>
+    </div>
+
+    <h1 class="page-title">Развивающие занятия для дошкольников в Выборгском районе<br><span class="page-title__accent">(в режиме детского сада)</span></h1>
+
+    <div class="da-intro">
+      <div class="da-intro__col">
+        <p class="da-intro__text">Развивающие занятия для детей дошкольного возраста становятся все более популярными в связи с повышенными требованиями к первоклассникам. Многие родители не хотят перегружать детей большим количеством информации, но, как показывает практика, первичные знания необходимы ребенку для быстрой адаптации к новой обстановке и школьным предметам.</p>
+        <a href="#" class="da-button">Записаться</a>
+      </div>
+      <img class="da-intro__photo" src="/images/developmentalactivity/childrensmain.png" width="385" height="403" alt="Развивающие занятия в центре «МамаДар»">
+    </div>
+
+  </div>
+
+  <div class="da-panel">
+    {% include 'components/panel-bg-tall.twig' %}
+    <div class="container">
+      <div class="da-panel__inner">
+
+        <h2 class="da-heading">
+          <span class="text-accent--navy">Методы обучения в развивающем центре «Мамадар»</span><br>
+          <span class="text-accent--navy">направлены на всестороннее развитие ребенка и</span><br>
+          <span class="text-accent--pink">включают в себя:</span>
+        </h2>
+
+        {% set categories = [
+          {
+            photo: '/images/developmentalactivity/child1.png',
+            height: 354,
+            alt: 'Формирование социальной адаптации детей',
+            title: 'Формирование социальной<br>адаптации детей:',
+            items: ['беседы,', 'игровая деятельность,', 'индивидуальная работа,', 'развлечения и тд.']
+          },
+          {
+            photo: '/images/developmentalactivity/child2.png',
+            height: 345,
+            alt: 'Подготовка к школе',
+            title: 'Подготовка<br>к школе:',
+            items: ['обучение грамоте,', 'математика,', 'чтение,', 'подготовка руки к письму (для детей от 3 до 7 лет).']
+          },
+          {
+            photo: '/images/developmentalactivity/child3.png',
+            height: 365,
+            alt: 'Развитие творческого потенциала',
+            title: 'Развитие творческого<br>потенциала:',
+            items: ['лепка,', 'рисование,', 'аппликация,', 'оригами,', 'конструирование,', 'театр,', 'музыка.']
+          },
+        ] %}
+
+        <div class="da-cards">
+          {% for item in categories %}
+            {% include 'components/category-card.twig' with { item: item } %}
+          {% endfor %}
+        </div>
+
+        <div class="da-combined">
+          <h3 class="da-combined__title">Комплексные интегрированные занятия:</h3>
+          <div class="da-combined__body">
+            <img class="da-combined__photo" src="/images/developmentalactivity/child4.png" width="384" height="367" alt="Комплексные интегрированные занятия">
+            <div class="da-combined__col">
+              <h4 class="da-combined__subtitle">Ясли:</h4>
+              <ul class="da-card__list">
+                <li>развитие речи,</li>
+                <li>сенсорное развитие,</li>
+                <li>развитие элементарных математических представлений,</li>
+                <li>работа с тестом,</li>
+                <li>работа с природным и сыпучим материалом.</li>
+              </ul>
+            </div>
+            <div class="da-combined__col">
+              <h4 class="da-combined__subtitle">Детский сад:</h4>
+              <ul class="da-card__list">
+                <li>развитие речи,</li>
+                <li>окружающий мир,</li>
+                <li>валеология,</li>
+                <li>петербурговедение,</li>
+                <li>практика (труд, опыты, эксперименты),</li>
+                <li>логоритмика,</li>
+                <li>спортчас,</li>
+                <li>физкультура на улице.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    {% include 'components/callout.twig' with {
+      modifier: 'callout--overlap',
+      text: '<b>Развивающие занятия</b> проходят в небольших группах, что позволяет педагогам обеспечить каждого ребенка необходимым вниманием. Сочетание индивидуального подхода, уникальной обучающей методики и квалифицированного персонала гарантирует высокую эффективность занятий и быстрое усвоение материала. А полностью оборудованные классы отлично подходят для комфортного обучения и планомерного развития новых навыков и знаний.'
+    } %}
+
+    <div class="da-about">
+      <h2 class="da-heading da-heading--about">
+        <span class="text-accent--pink">Особенности развивающих занятий</span><br>
+        <span class="text-accent--navy">в частном центре «Мамадар»</span>
+      </h2>
+      <div class="da-about__body">
+        <img class="da-about__photo" src="/images/developmentalactivity/child5.png" width="383" height="393" alt="Особенности развивающих занятий в центре «МамаДар»">
+        <p class="da-about__text">Развивающие занятия от детского центра «Мамадар» проходят в свободном стиле преподавания, который позволяет правильно распределить нагрузку во время обучения. Опытные педагоги помогают в игровой форме раскрыть аналитические и творческие способности ребенка. Такой подход делает процесс обучения максимально эффективным и увлекательным. Регулярные занятия формируют положительное отношение к учебе, а также мотивируют будущих школьников на отличный результат! Чтобы записаться на развивающие занятия в Выборгском районе, позвоните нам по номеру <a href="tel:+79219150186">+7 (921) 915-01-86</a> или <a href="#">воспользуйтесь формой обратной связи</a></p>
+      </div>
+    </div>
+
+    <div class="panel-gallery">
+      {% include 'components/gallery.twig' with {
+        items: [
+          { src: '/images/childrencourses/sliders/one/slide-1.png', alt: 'Развивающие занятия в центре «МамаДар»' },
+          { src: '/images/childrencourses/sliders/one/slide-2.png', alt: 'Развивающие занятия в центре «МамаДар»' },
+          { src: '/images/childrencourses/sliders/one/slide-3.png', alt: 'Развивающие занятия в центре «МамаДар»' },
+          { src: '/images/childrencourses/sliders/one/slide-4.png', alt: 'Развивающие занятия в центре «МамаДар»' },
+        ]
+      } %}
+    </div>
+
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,122 @@
+{% extends 'layouts/base.twig' %}
+
+{% block title %}Факультативы для детей дошкольного возраста — {{ siteName }}{% endblock %}
+
+{% block bodyClass %}page-electives{% endblock %}
+
+{% block content %}
+<section class="electives">
+  <div class="container">
+
+    <div class="ss-breadcrumbs">
+      <a href="/" class="ss-breadcrumbs__link">Главная</a>
+      <span class="ss-breadcrumbs__sep">»</span>
+      <span class="ss-breadcrumbs__link">Развиваемся вместе</span>
+      <span class="ss-breadcrumbs__sep">»</span>
+      <span class="ss-breadcrumbs__current">Факультативы</span>
+    </div>
+
+    <h1 class="page-title">Факультативы для детей<br><span class="page-title__accent">дошкольного возраста:</span></h1>
+
+    {% set electives = [
+      {
+        photo: '/images/childrencourses/izo.png',
+        height: 398,
+        alt: 'ИЗО-студия «Весёлый карандаш»',
+        title: 'ИЗО-СТУДИЯ<br>«ВЕСЕЛЫЙ КАРАНДАШ»',
+        numbered: false,
+        groups: [
+          {
+            stats: [
+              { label: 'Для детей:', value: 'от 3,6 лет' },
+              { label: 'Длительность:', value: '40 минут' },
+              { label: 'Стоимость:', value: '4 800 ₽' },
+            ]
+          }
+        ],
+        slides: [
+          { src: '/images/childrencourses/sliders/one/slide-1.png', alt: 'Занятия в ИЗО-студии «Весёлый карандаш»' },
+          { src: '/images/childrencourses/sliders/one/slide-2.png', alt: 'Занятия в ИЗО-студии «Весёлый карандаш»' },
+          { src: '/images/childrencourses/sliders/one/slide-3.png', alt: 'Занятия в ИЗО-студии «Весёлый карандаш»' },
+          { src: '/images/childrencourses/sliders/one/slide-4.png', alt: 'Занятия в ИЗО-студии «Весёлый карандаш»' },
+        ]
+      },
+      {
+        photo: '/images/childrencourses/english.png',
+        height: 366,
+        alt: 'Игровой английский язык',
+        title: 'ИГРОВОЙ АНГЛИЙСКИЙ ЯЗЫК',
+        numbered: true,
+        groups: [
+          {
+            stats: [
+              { label: 'Для детей:', value: 'от 3-4 лет' },
+              { label: 'Длительность:', value: '45 минут' },
+              { label: 'Стоимость:', value: '4 800 ₽' },
+            ]
+          },
+          {
+            stats: [
+              { label: 'Для детей:', value: 'от 5-7 лет' },
+              { label: 'Длительность:', value: '60 минут' },
+              { label: 'Стоимость:', value: '5 200 ₽' },
+            ]
+          }
+        ],
+        slides: [
+          { src: '/images/childrencourses/sliders/two/slide-1.png', alt: 'Занятия по английскому языку' },
+          { src: '/images/childrencourses/sliders/two/slide-2.png', alt: 'Занятия по английскому языку' },
+          { src: '/images/childrencourses/sliders/two/slide-3.png', alt: 'Занятия по английскому языку' },
+          { src: '/images/childrencourses/sliders/two/slide-4.png', alt: 'Занятия по английскому языку' },
+        ]
+      },
+      {
+        photo: '/images/childrencourses/robotics.png',
+        height: 360,
+        alt: 'Робототехника',
+        title: 'Робототехника',
+        numbered: false,
+        groups: [
+          {
+            stats: [
+              { label: 'Для детей:', value: 'от 4 лет' },
+              { label: 'Группы:', value: 'по 7-8 человек' },
+              { label: 'Стоимость:', value: '6 000 ₽/мес' },
+            ]
+          }
+        ],
+        wideStats: [
+          { label: 'График занятий:', value: '4 занятия/мес, по 60 мин.<br>Понедельник с 16:00-17:00 и 17:00-18:00' },
+        ],
+        slides: [
+          { src: '/images/childrencourses/sliders/three/slide-1.png', alt: 'Занятия по робототехнике' },
+          { src: '/images/childrencourses/sliders/three/slide-2.png', alt: 'Занятия по робототехнике' },
+          { src: '/images/childrencourses/sliders/three/slide-3.png', alt: 'Занятия по робототехнике' },
+          { src: '/images/childrencourses/sliders/three/slide-4.png', alt: 'Занятия по робототехнике' },
+        ]
+      },
+      {
+        photo: '/images/childrencourses/logoped.png',
+        height: 357,
+        alt: 'Логопед',
+        title: 'ЛОГОПЕД',
+        numbered: false,
+        groups: [
+          {
+            stats: [
+              { label: 'Количество занятий:', value: '1 занятие' },
+              { label: 'Длительность:', value: '45 минут' },
+              { label: 'Стоимость:', value: '2 100 ₽' },
+            ]
+          }
+        ]
+      },
+    ] %}
+
+    {% for item in electives %}
+      {% include 'components/elective.twig' with { item: item, index: loop.index } %}
+    {% endfor %}
+
+  </div>
+</section>
+{% endblock %}

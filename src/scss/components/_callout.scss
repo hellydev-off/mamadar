@@ -1,0 +1,65 @@
+.callout {
+  position: relative;
+  z-index: 2;
+  margin: 40px 0 48px;
+
+  &__cloud {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  &__inner {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    padding: 48px 64px;
+  }
+
+  &__icon {
+    flex: 0 0 56px;
+    width: 56px;
+    height: 56px;
+  }
+
+  &__text {
+    font-family: $font-family-base;
+    font-size: 20px;
+    line-height: 1.45;
+    color: $c-text;
+    margin: 0;
+
+    b { font-weight: 700; color: $c-primary; }
+  }
+}
+
+// pulls the callout up so it straddles the bottom edge of whatever
+// decorative panel it follows — part on the panel's background, part on
+// the plain page below. The exact amount depends on the callout's own
+// (fixed, known-at-build-time) content height, so each page that uses this
+// modifier overrides the value scoped under its own body class.
+.callout--overlap {
+  margin-top: -120px;
+}
+
+@media (max-width: 991px) {
+  .callout__inner {
+    position: static;
+    flex-direction: column;
+    text-align: center;
+    padding: 32px 24px;
+  }
+
+  .callout__cloud { display: none; }
+
+  .callout {
+    background: rgb(255, 237, 223);
+    border-radius: 24px;
+  }
+
+  // the straddle effect only reads well on desktop, where the panel's
+  // bottom edge is a predictable distance above the callout
+  .callout--overlap { margin-top: 0; }
+}

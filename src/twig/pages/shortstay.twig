@@ -1,0 +1,64 @@
+{% extends 'layouts/base.twig' %}
+
+{% block title %}Группа кратковременного пребывания Выборгское ш. 13 — {{ siteName }}{% endblock %}
+
+{% block bodyClass %}page-shortstay{% endblock %}
+
+{% block content %}
+<section class="ss">
+  <div class="container">
+
+    <div class="ss-breadcrumbs">
+      <a href="/" class="ss-breadcrumbs__link">Главная</a>
+      <span class="ss-breadcrumbs__sep">»</span>
+      <span class="ss-breadcrumbs__current">ГРУППА КРАТКОВРЕМЕННОГО ПРЕБЫВАНИЯ Выборгское ш. 13</span>
+    </div>
+
+    <h1 class="page-title">Группа кратковременного<br>пребывания Выборгское ш. 13</h1>
+
+    <div class="ss-intro">
+      <img class="ss-intro__photo" src="/images/shortstay/girls.png" width="383" height="385" alt="Дети группы кратковременного пребывания">
+      <p class="ss-intro__text">
+        В последнее время переживания родителей по поводу адаптации детей к садику увеличились. Мамы и папы беспокоятся о том, будет ли хорошо их ребенку в саду. И их переживания очень понятны, ведь они отдают в сад самого любимого и родного человека. Мы спешим Вас обрадовать. Мы нашли прекрасный вариант легкой адаптации — группа кратковременного пребывания. Малыши будут находится в саду всего 3 часа в день. За это время ребенок узнает много интересного. В трехчасовое пребывание входит комплекс развивающих занятий — физкультура, логоритмика, музыкальное занятие, а так же проходят занятия на развитие творческих
+      </p>
+      <p class="ss-intro__text ss-intro__text--full">
+        способностей (лепка, рисование, работа с тестом и кинетическим песком, работа с различными крупами). Занятия построены так, чтобы малышу было интересно. Группа кратковременного пребывания — это прекрасная возможность продуктивного времяприпровождения не только для детей, но и для мам.
+      </p>
+    </div>
+
+    <div class="ss-features">
+      <div class="ss-feature">
+        {% include 'components/cloud.twig' %}
+        <div class="ss-feature__content">
+          <span class="ss-feature__label">Возраст:</span>
+          <span class="ss-feature__value">от 1,6 до 3 лет</span>
+        </div>
+      </div>
+      <div class="ss-feature">
+        {% include 'components/cloud.twig' %}
+        <div class="ss-feature__content">
+          <span class="ss-feature__label">Стоимость:</span>
+          <span class="ss-feature__value">26 000 руб. / мес</span>
+        </div>
+      </div>
+      <div class="ss-feature">
+        {% include 'components/cloud.twig' %}
+        <div class="ss-feature__content">
+          <span class="ss-feature__label">График:</span>
+          <span class="ss-feature__value">3 раза в неделю<br>с 09-30 до 12-30</span>
+        </div>
+      </div>
+    </div>
+
+    {% include 'components/gallery.twig' with {
+      items: [
+        { src: '/images/shortstay/slide-1.png', alt: 'Занятия в группе кратковременного пребывания' },
+        { src: '/images/shortstay/slide-2.png', alt: 'Занятия в группе кратковременного пребывания' },
+        { src: '/images/shortstay/slide-3.png', alt: 'Занятия в группе кратковременного пребывания' },
+        { src: '/images/shortstay/slide-4.png', alt: 'Занятия в группе кратковременного пребывания' },
+      ]
+    } %}
+
+  </div>
+</section>
+{% endblock %}

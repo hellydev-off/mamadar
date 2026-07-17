@@ -1,0 +1,98 @@
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+body {
+  font-family: $font-family-base;
+  font-size:   $font-size-base;
+  color:       $c-text;
+  background:  #fff;
+}
+
+a {
+  color: $c-primary;
+  text-decoration: none;
+  &:hover, &:focus { color: darken($c-primary, 10%); text-decoration: none; }
+}
+
+img { max-width: 100%; display: block; }
+
+// An <img width height> pair maps to real CSS width/height via the UA
+// stylesheet (not just an aspect-ratio hint). Once a component's own CSS
+// overrides width for responsive sizing without also touching height, that
+// UA-level height mapping is still in effect and pins the image to its raw
+// natural-pixel height — stretching or squashing it out of proportion at
+// every width where a page overrides the size. Bring height back to auto
+// (author-origin, so it wins over the UA rule) for every image sized this
+// way; components that intentionally crop via object-fit (gallery grids,
+// slider thumbnails) don't set width/height attributes, so this rule never
+// reaches them.
+img[width][height] { height: auto; }
+
+.main-content { min-height: 400px; }
+
+// locked by JS while the mobile nav dropdown is open
+body.nav-open { overflow: hidden; }
+
+.svg-icon {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.text-accent {
+  &--pink { color: $c-primary; }
+  &--navy { color: $c-navy; }
+}
+
+// gallery/photo block sitting on plain white right below a decorative panel
+.panel-gallery {
+  position: relative;
+  padding-top: 40px;
+  margin-top: 8px;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 120px;
+    height: 4px;
+    border-radius: 2px;
+    background: $c-primary;
+  }
+}
+
+.num-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border: 2px solid $c-primary;
+  border-radius: 50%;
+  font-family: $font-family-heading;
+  font-size: 20px;
+  color: $c-primary;
+}
+
+.page-title {
+  font-family: $font-family-heading;
+  font-size: 52px;
+  line-height: 1.12;
+  color: $c-primary;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  margin: 0 0 40px;
+
+  &__accent { color: $c-navy; }
+}
+
+@media (max-width: 991px) {
+  .page-title { font-size: 38px; }
+}
+
+@media (max-width: 767px) {
+  .page-title { font-size: 30px; }
+}

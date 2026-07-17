@@ -1,0 +1,22 @@
+<div class="day-plan day-plan--{{ variant }}">
+  {% if cloud %}
+    {% include cloud %}
+  {% elseif variant == 'full' %}
+    {% include 'components/cloud-day-full.twig' %}
+  {% else %}
+    {% include 'components/cloud-day-half.twig' %}
+  {% endif %}
+  <div class="day-plan__content">
+    <h3 class="day-plan__title">{{ title|raw }}</h3>
+    <div class="day-plan__rows">
+      {% for row in rows %}
+      <div class="day-plan__row">
+        <span class="day-plan__label">{{ row.label }}</span>
+        <span class="day-plan__dots"></span>
+        <span class="day-plan__value">{{ row.value }}</span>
+      </div>
+      {% endfor %}
+    </div>
+    <a href="#" class="day-plan__button">Записаться</a>
+  </div>
+</div>

@@ -1,0 +1,9 @@
+<div class="da-card">
+  <img class="da-card__photo" src="{{ item.photo }}" width="338" height="{{ item.height }}" alt="{{ item.alt }}">
+  <h3 class="da-card__title">{{ item.title|raw }}</h3>
+  <ul class="da-card__list">
+    {% for point in item.items %}
+    <li>{{ point }}</li>
+    {% endfor %}
+  </ul>
+</div>

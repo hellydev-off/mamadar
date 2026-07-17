@@ -1,0 +1,38 @@
+// ─── Variables (Bootstrap overrides + custom) ─────────────────────────────────
+@import "components/variables";
+@import "components/fonts";
+
+// ─── Bootstrap 3 ──────────────────────────────────────────────────────────────
+@import "../../node_modules/bootstrap-sass/assets/stylesheets/bootstrap";
+
+// ─── Base ─────────────────────────────────────────────────────────────────────
+@import "components/base";
+
+// ─── Components ───────────────────────────────────────────────────────────────
+@import "components/gallery";
+@import "components/cta-cloud";
+@import "components/photo-slider";
+@import "components/callout";
+@import "components/shortstay";
+@import "components/mamadar";
+@import "components/contacts";
+@import "components/electives";
+@import "components/kindergarten";
+@import "components/developmental-activities";
+@import "components/speech-therapist";
+@import "components/afterschool";
+
+// ─── Responsive (must stay LAST so breakpoint overrides win) ──────────────────
+
+// ─── Global overflow fix ───────────────────────────────────────────────────────
+html,
+body {
+  overflow-x: hidden;
+  background-color: #f5f9ff;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}

@@ -1,0 +1,61 @@
+{% extends 'layouts/base.twig' %}
+
+{% block title %}Центр детского развития «МамаДар» — {{ siteName }}{% endblock %}
+
+{% block bodyClass %}page-mamadar{% endblock %}
+
+{% block content %}
+<section class="md">
+  <div class="container">
+
+    <div class="ss-breadcrumbs">
+      <a href="/" class="ss-breadcrumbs__link">Главная</a>
+      <span class="ss-breadcrumbs__sep">»</span>
+      <span class="ss-breadcrumbs__current">Давайте познакомимся</span>
+    </div>
+
+    <h1 class="page-title">Центр детского развития<br>«МамаДар»</h1>
+
+    <div class="md-intro">
+      <img class="md-intro__photo" src="/images/mamadar/family.png" width="457" height="464" alt="Мама с детьми в центре «МамаДар»">
+      <div class="md-intro__text">
+        <p>Центр развития ребёнка «МамаДар» – это детское учреждение Приморского района.</p>
+        <p>Что обозначает это слово МамаДар? Вариантов много и на любой вкус… Для каждой молодой женщины рождение ребёнка – это ДАР. Ощутить себя МАМОЙ – огромное счастье…</p>
+        <p>Что же мы можем ПОДАРИТЬ этой счастливой МАМОЧКЕ? Конечно, предложить для её малыша самые комфортные условия пребывания: вкусную домашнюю пищу, добрых и внимательных окружающих его взрослых, светлые и уютные помещения, самостоятельные игровые площадки, безопасность, содержательные и грамотно организованные занятия.</p>
+      </div>
+    </div>
+
+    <div class="md-story">
+      <img class="md-story__photo" src="/images/mamadar/child.png" width="457" height="468" alt="Дети центра «МамаДар»">
+      <p class="md-story__text">Детский сад-ясли «МамаДар» богат своими традициями: интересные праздники и развлечения, обучение и повышение педагогического мастерства сотрудников на базе центра «МамаДар».</p>
+      <p class="md-story__text">Детский центр развития ребёнка «МамаДар» ПОДАРИТ возможность МАМОЧКАМ на время окунуться в мир собственных интересов, реализовать планы и поставленные задачи, при этом не беспокоясь о своём ребёнке, радуясь его успехам и положительным эмоциям.</p>
+      <p class="md-story__text md-story__text--full">Спешите в центр развития ребёнка «МАМАДАР» и мы обязательно удовлетворим ваши запросы!</p>
+    </div>
+
+    {% include 'components/cta-cloud.twig' with { accent: 'Позаботьтесь', text: 'о будущем Вашего ребенка прямо сейчас!' } %}
+
+    <div class="md-video">
+      <img class="md-video__side md-video__side--girl" src="/images/mamadar/girl.png" width="248" height="438" alt="Девочка">
+      <div class="md-video__frame">
+        <img src="/images/mamadar/video.png" width="704" height="552" alt="Видео о центре «МамаДар»">
+        <button class="md-video__play" type="button" aria-label="Смотреть видео">
+          <svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path fill-rule="evenodd" fill="rgb(255, 255, 255)" d="M63.100,127.100 C28.654,127.100 -0.000,99.346 -0.000,63.999 C-0.000,28.653 28.654,-0.000 63.100,-0.000 C99.346,-0.000 127.100,28.653 127.100,63.999 C127.100,99.346 99.346,127.100 63.100,127.100 ZM90.004,58.804 L54.001,38.011 C50.001,35.701 45.000,38.588 45.000,43.207 L45.000,84.794 C45.000,89.413 50.001,92.299 54.001,89.989 L90.004,69.196 C94.003,66.886 94.003,61.114 90.004,58.804 Z"/>
+          </svg>
+        </button>
+      </div>
+      <img class="md-video__side md-video__side--boy" src="/images/mamadar/boy.png" width="222" height="426" alt="Мальчик">
+    </div>
+
+    {% include 'components/gallery.twig' with {
+      items: [
+        { src: '/images/shortstay/slide-1.png', alt: 'Занятия в центре «МамаДар»' },
+        { src: '/images/shortstay/slide-2.png', alt: 'Занятия в центре «МамаДар»' },
+        { src: '/images/shortstay/slide-3.png', alt: 'Занятия в центре «МамаДар»' },
+        { src: '/images/shortstay/slide-4.png', alt: 'Занятия в центре «МамаДар»' },
+      ]
+    } %}
+
+  </div>
+</section>
+{% endblock %}

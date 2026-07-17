@@ -1,0 +1,41 @@
+<div class="course">
+  <div class="course__head">
+    <img class="course__photo" src="{{ item.photo }}" width="366" height="{{ item.height }}" alt="{{ item.alt }}">
+    <div class="course__content">
+      <h2 class="course__title">{{ item.title|raw }}</h2>
+
+      {% for group in item.groups %}
+      <div class="course__row{% if item.numbered %} course__row--numbered{% endif %}">
+        {% if item.numbered %}<span class="num-badge">{{ loop.index }}</span>{% endif %}
+        <div class="course__stats">
+          {% for stat in group.stats %}
+          <div class="course__stat">
+            <span class="course__stat-label">{{ stat.label }}</span>
+            <span class="course__stat-value">{{ stat.value|raw }}</span>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+      {% endfor %}
+
+      {% if item.wideStats %}
+      <div class="course__row">
+        <div class="course__stats course__stats--wide">
+          {% for stat in item.wideStats %}
+          <div class="course__stat course__stat--wide">
+            <span class="course__stat-label">{{ stat.label }}</span>
+            <span class="course__stat-value">{{ stat.value|raw }}</span>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+      {% endif %}
+
+      <a href="#" class="course__button">Записаться</a>
+    </div>
+  </div>
+
+  {% if item.slides %}
+  {% include 'components/photo-slider.twig' with { id: 'courseSlider' ~ index, images: item.slides } %}
+  {% endif %}
+</div>

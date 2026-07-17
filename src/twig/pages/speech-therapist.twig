@@ -1,0 +1,113 @@
+{% extends 'layouts/base.twig' %}
+
+{% block title %}Занятия с логопедом – постановка и исправление речи — {{ siteName }}{% endblock %}
+
+{% block bodyClass %}page-speech-therapist{% endblock %}
+
+{% block content %}
+<section class="st">
+  <div class="container">
+
+    <div class="ss-breadcrumbs">
+      <a href="/" class="ss-breadcrumbs__link">Главная</a>
+      <span class="ss-breadcrumbs__sep">»</span>
+      <span class="ss-breadcrumbs__link">Развивающие занятия</span>
+      <span class="ss-breadcrumbs__sep">»</span>
+      <span class="ss-breadcrumbs__current">Занятия с логопедом</span>
+    </div>
+
+    <h1 class="page-title">Занятия с логопедом – постановка<br>и исправление речи</h1>
+
+    <div class="st-intro">
+      <img class="st-intro__photo" src="/images/sessiontherapist/girls.png" width="383" height="393" alt="Занятия с логопедом в центре «МамаДар»">
+      <div class="st-intro__text">
+        <p>Большинство маленьких детей страдают от небольших дефектов речи, которые нужно исправлять как можно раньше. Занятия с логопедом помогут поставить правильную речь и четко произносить все нужные звуки. Однако заняться постановкой речи следует как можно раньше, иначе высока опасность выработки привычки, от которой будет сложно избавиться.</p>
+        <p>В нашем детском центре присутствует услуга занятий с логопедом. Квалифицированный специалист поможет избавиться от недостатков и сделать речь ребенка чистой и правильной. При этом, занятие ведет профессиональный педагог, который пользуется современными методиками и инструментами.</p>
+      </div>
+    </div>
+
+    <h2 class="st-offer-heading">Мы предлагаем:</h2>
+
+    <div class="st-plans">
+      {% include 'components/day-plan.twig' with {
+        variant: 'full',
+        cloud: 'components/cloud-speech-diagnosis.twig',
+        title: 'Диагностика<br>логопеда',
+        rows: [
+          { label: 'Стоимость', value: '2 500 руб.' },
+        ]
+      } %}
+      {% include 'components/day-plan.twig' with {
+        variant: 'half',
+        cloud: 'components/cloud-speech-session.twig',
+        title: 'Занятие с логопедом<br>60 мин',
+        rows: [
+          { label: 'Стоимость', value: '2 100 руб.' },
+        ]
+      } %}
+    </div>
+
+  </div>
+
+  <div class="st-panel">
+    {% include 'components/panel-bg.twig' %}
+    <div class="container">
+      <div class="st-panel__inner">
+
+        <div class="st-about">
+          <img class="st-about__photo" src="/images/sessiontherapist/family.png" width="575" height="458" alt="Логопед в детском саду «МамаДар»">
+          <div class="st-about__content">
+            <h2 class="st-about__heading">
+              <span class="text-accent--pink">Логопед в детском саду –</span><br>
+              <span class="text-accent--navy">учимся говорить правильно</span>
+            </h2>
+            <p class="st-about__text">Исправлением речи занимаются с ранних лет, и эту обязанность принимает на себя логопед в детском саду, который научит малыша говорить правильно и разборчиво. В нашем детском центре вы можете записать своего ребенка на такие занятия и уже через короткое время получите вполне ощутимый результат.</p>
+          </div>
+        </div>
+
+        <h3 class="st-benefits__heading">
+          <span class="text-accent--navy">Наши будущие клиенты обязательно отметят</span><br>
+          <span class="text-accent--navy">следующие</span> <span class="text-accent--pink">преимущества</span> <span class="text-accent--navy">занятий в нашем центре:</span>
+        </h3>
+
+        {% set benefits = [
+          { title: 'Удобное расписание.', text: 'Занятия логопеда в детском саду проходят по определенному графику, и родители могут выбрать такое время, которое не будет отрывать их от рабочих дел.' },
+          { title: 'Профессиональные сотрудники.', text: 'В нашем центре работают квалифицированные педагоги с огромным опытом работы, которые способны справиться с самой сложной задачей.' },
+          { title: 'Уникальная методика.', text: 'Уроки с логопедом в нашем детском саду проводятся по специально отработанной методике, которая дает самые высокие результаты.' },
+          { title: 'Индивидуальная работа.', text: 'Каждое занятие с логопедом проводится в игровой форме и носит характер индивидуального обучения, поэтому малышам проще приспособиться к педагогу, и они лучше воспринимают информацию.' },
+        ] %}
+
+        <ul class="st-benefits__list">
+          {% for item in benefits %}
+          <li class="st-benefits__item">
+            <span class="st-benefits__num">{{ loop.index }}</span>
+            <span class="st-benefits__text"><b>{{ item.title }}</b> {{ item.text }}</span>
+          </li>
+          {% endfor %}
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    {% include 'components/callout.twig' with {
+      modifier: 'callout--overlap',
+      bg: 'components/callout-bg-speech.twig',
+      text: '<b>Правильная речь</b> – это залог успешного обучения в школе, поэтому родители уделяют большое внимание постановке четкого произношения. Наши профессиональные преподаватели помогут добиться впечатляющих успехов за короткое время и сделают речь ребенка чистой и грамотной.'
+    } %}
+
+    <div class="panel-gallery">
+      {% include 'components/gallery.twig' with {
+        items: [
+          { src: '/images/childrencourses/sliders/one/slide-1.png', alt: 'Занятия с логопедом в центре «МамаДар»' },
+          { src: '/images/childrencourses/sliders/one/slide-2.png', alt: 'Занятия с логопедом в центре «МамаДар»' },
+          { src: '/images/childrencourses/sliders/one/slide-3.png', alt: 'Занятия с логопедом в центре «МамаДар»' },
+          { src: '/images/childrencourses/sliders/one/slide-4.png', alt: 'Занятия с логопедом в центре «МамаДар»' },
+        ]
+      } %}
+    </div>
+  </div>
+
+</section>
+{% endblock %}

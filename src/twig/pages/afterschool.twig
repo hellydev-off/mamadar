@@ -1,0 +1,153 @@
+{% extends 'layouts/base.twig' %}
+
+{% block title %}Продленка в детском центре «МамаДар» — {{ siteName }}{% endblock %}
+
+{% block bodyClass %}page-afterschool{% endblock %}
+
+{% block content %}
+<section class="afs">
+  <div class="container">
+
+    <div class="ss-breadcrumbs">
+      <a href="/" class="ss-breadcrumbs__link">Главная</a>
+      <span class="ss-breadcrumbs__sep">»</span>
+      <a href="developmental-activities.html" class="ss-breadcrumbs__link">Развивающие занятия</a>
+      <span class="ss-breadcrumbs__sep">»</span>
+      <span class="ss-breadcrumbs__current">Продленка</span>
+    </div>
+
+    <h1 class="page-title">Продленка в детском центре<br>«МамаДар»</h1>
+
+    {% include 'components/callout.twig' with {
+      text: 'Детский развивающий центр «МамаДар» СПЕЦИАЛЬНО ДЛЯ ВАС РАЗРАБОТАЛ ПРОЕКТ <b>ПРОДЛЁНКА</b>, который взаимодействует со школьной программой'
+    } %}
+
+    <div class="afs-intro">
+      <img class="afs-intro__photo" src="/images/afterschool/child1.png" width="391" height="395" alt="Дети на продленке в центре «МамаДар»">
+      <div class="afs-intro__col">
+        <h2 class="afs-intro__heading">Уважаемые родители!</h2>
+        <p class="afs-intro__text">На базе детского центра «МамаДар» существует группа продленного дня для детей младшего школьного возраста. Мы поможем решить такие насущие вопросы, как: Кто встретит и накормит ребёнка после уроков? Кто поможет с домашним заданием? Чем ребёнок будет занят в свободное время? Кто отправится с ним на прогулку?</p>
+        <p class="afs-intro__text">Продленка для начальных классов – это эффективное решение, которое будет полезным для самого ребенка и избавит родителей от множества хлопот. Если вам катастрофически не хватает времени на то, чтобы делать с ребенком домашнее задание и позаботиться о нем после школы, то в нашем центре вам предложат отличное решение такой насущной проблемы.</p>
+      </div>
+    </div>
+
+    <div class="afs-video">
+      <img src="/images/afterschool/video.png" width="1183" height="477" alt="Занятия на продленке в центре «МамаДар»">
+    </div>
+
+    <div class="afs-group">
+      <h2 class="afs-heading">
+        <span class="text-accent--pink">Группа продленного дня</span><br>
+        <span class="text-accent--navy">для учеников начальной школы</span>
+      </h2>
+      <div class="afs-group__body">
+        <img class="afs-group__photo" src="/images/afterschool/girl.png" width="573" height="612" alt="Ученица начальной школы на продленке">
+        <ol class="afs-group__list">
+          <li><span class="afs-num">1</span><span class="afs-group__text">Удобно</span></li>
+          <li><span class="afs-num">2</span><span class="afs-group__text">Полезно</span></li>
+          <li><span class="afs-num">3</span><span class="afs-group__text">Безопасно</span></li>
+          <li><span class="afs-num">4</span><span class="afs-group__text">Встретим из школы</span></li>
+          <li><span class="afs-num">5</span><span class="afs-group__text">3-х разовое питание</span></li>
+          <li><span class="afs-num">6</span><span class="afs-group__text">Поможем с домашним заданием</span></li>
+          <li><span class="afs-num">7</span><span class="afs-group__text">Организуем досуг и прогулку</span></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="afs-practice">
+      <h2 class="afs-heading">
+        <span class="text-accent--pink">Практичность и польза продленки</span>
+      </h2>
+      <div class="afs-practice__body">
+        <img class="afs-practice__photo" src="/images/afterschool/men.png" width="573" height="611" alt="Мальчик на продленке">
+        <p class="afs-practice__text">Когда ребенок идет в школу, возникает множество проблем, которые предстоит решать родителям. Занятия в первых классах заканчиваются рано, и ребенка нужно забрать со школы, позаботиться о его питании и сделать домашнее задание. В такие моменты одному из родителей приходится отказываться от рабочих обязанностей и проводить большую часть времени со школьником. Однако не всегда возможно уделять много внимания воспитанию ребенка, и это может отразиться на его будущей личности. На базе нашего детского центра создана продленка для школьников, которая представляет собой целый комплекс дополнительных услуг. Мы избавим вас от забот и от необходимости отпрашиваться с работы и заботиться о ребенке. К тому же, мы не только предлагаем уход и заботу, но и поможем сделать ребенка более восприимчивым к учебе и добиваться высоких результатов. Все, что необходимо ребенку для полноценного развития, предоставят наши преподаватели. Обучение проходит в просторных помещениях, оборудованных всем необходимым для комфортного отдыха.</p>
+      </div>
+    </div>
+
+    <div class="afs-plans">
+      {% include 'components/day-plan.twig' with {
+        variant: 'full',
+        title: '5 раз в неделю',
+        rows: [
+          { label: 'Режим', value: 'с 12.00 до 19.00' },
+          { label: 'Стоимость', value: '25 000 руб.' },
+        ]
+      } %}
+      {% include 'components/day-plan.twig' with {
+        variant: 'half',
+        title: '3 раза в неделю',
+        rows: [
+          { label: 'Режим', value: 'с 12.00 до 19.00' },
+          { label: 'Стоимость', value: '21 000 руб.' },
+        ]
+      } %}
+    </div>
+
+  </div>
+
+  <div class="afs-panel">
+    {% include 'components/panel-bg-additional.twig' %}
+    <div class="container">
+      <div class="afs-panel__inner">
+
+        <h2 class="afs-heading">
+          <span class="text-accent--pink">Дополнительные занятия:</span>
+        </h2>
+
+        <div class="afs-extra">
+          <img class="afs-extra__photo" src="/images/afterschool/dop1.png" width="377" height="381" alt="Шахматные игры на продленке">
+          <img class="afs-extra__photo" src="/images/afterschool/dop2.png" width="377" height="392" alt="Занятия каратэ на продленке">
+          <img class="afs-extra__photo" src="/images/afterschool/dop3.png" width="377" height="418" alt="Творческая мастерская на продленке">
+        </div>
+
+        <div class="afs-extra__cols">
+          <ul class="da-card__list">
+            <li>кулинарные мастер-классы;</li>
+            <li>поисковые игры;</li>
+            <li>интеллектуальные викторины «Что? Где? Когда?» или «Кто хочет стать миллионером»;</li>
+            <li>тематические прогулки,</li>
+            <li>творческая мастерская.</li>
+            <li>поэтические вечера «Стихи при свечах»</li>
+            <li>чтение и обсуждение художественной литературы;</li>
+          </ul>
+          <ul class="da-card__list">
+            <li>литературные викторины;</li>
+            <li>инсценировка сказок, стихов;</li>
+            <li>изготовление атрибутов к инсценировкам своими руками;</li>
+            <li>домашний кинотеатр.</li>
+            <li>увлекательные презентации в библиотеке №7</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="afs-schedule">
+      <h2 class="afs-heading afs-heading--center">
+        <span class="text-accent--pink">Распорядок дня:</span>
+      </h2>
+      <div class="afs-schedule__table">
+        {% set schedule = [
+          { time: '13:00 – 13:30', activity: 'Сбор детей / Прогулка;' },
+          { time: '13:45 – 14:00', activity: 'Обед;' },
+          { time: '14:00 – 15:00', activity: 'Отдых;' },
+          { time: '15:00 – 16:00', activity: 'Работа над домашним заданием;' },
+          { time: '16:00 – 16:10', activity: 'Весёлая переменка / Полдник;' },
+          { time: '16:10 – 17:00', activity: 'Самостоятельная работа над домашним заданием;' },
+          { time: '17:00 – 17:30', activity: 'Клубный час;' },
+          { time: '17:30 – 17:50', activity: 'Ужин;' },
+          { time: '18:00 – 19:30', activity: 'Свободная деятельность / Прогулка.' },
+        ] %}
+        {% for row in schedule %}
+        <div class="afs-schedule__row">
+          <span class="afs-schedule__time">{{ row.time }}</span>
+          <span class="afs-schedule__activity">{{ row.activity }}</span>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

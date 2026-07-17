@@ -1,0 +1,103 @@
+{% extends 'layouts/base.twig' %}
+
+{% block title %}Частный детский сад – ясли в Выборгском районе — {{ siteName }}{% endblock %}
+
+{% block bodyClass %}page-kindergarten{% endblock %}
+
+{% block content %}
+<section class="kg">
+  <div class="container">
+
+    <div class="ss-breadcrumbs">
+      <a href="/" class="ss-breadcrumbs__link">Главная</a>
+      <span class="ss-breadcrumbs__sep">»</span>
+      <span class="ss-breadcrumbs__current">Частный детский сад – ясли в Выборгском районе</span>
+    </div>
+
+    <h1 class="page-title">Детский сад – ясли<br>в Выборгском районе</h1>
+
+    <div class="kg-intro">
+      <img class="kg-intro__photo" src="/images/childrenside/child1.png" width="390" height="392" alt="Дети в центре «МамаДар»">
+      <p class="kg-intro__text">Частный детский сад-ясли – это отличная альтернатива государственным учреждениям, которая позволяет современным родителям избежать больших очередей, а малышам обеспечивает все самое необходимое для гармоничного и полноценного развития. Детский развивающий центр «Мамадар» учитывает главные потребности малышей с самого раннего возраста и предлагает уникальную методику обучения, с учетом индивидуальных особенностей ребенка.</p>
+    </div>
+
+    <div class="kg-plans">
+      {% include 'components/day-plan.twig' with {
+        variant: 'full',
+        title: 'Полный день:',
+        rows: [
+          { label: 'Режим', value: 'с 8.00 до 19.00' },
+          { label: 'Стоимость', value: '44 000 руб.' },
+        ]
+      } %}
+      {% include 'components/day-plan.twig' with {
+        variant: 'half',
+        title: 'Неполный день:',
+        rows: [
+          { label: 'Режим', value: 'с 8.00 до 13.00' },
+          { label: 'Стоимость', value: '35 000 руб.' },
+        ]
+      } %}
+    </div>
+
+  </div>
+
+  <div class="kg-panel">
+    {% include 'components/panel-bg.twig' %}
+    <div class="container">
+      <div class="kg-panel__inner">
+
+        <div class="kg-benefits">
+          <h2 class="kg-benefits__heading">
+            <span class="text-accent--pink">Детский сад-ясли Выборгского района</span><br>
+            <span class="text-accent--navy">предлагает посетителям</span><br>
+            <span class="text-accent--navy">следующие</span> <span class="text-accent--pink">преимущества:</span>
+          </h2>
+          <div class="kg-benefits__body">
+            <img class="kg-benefits__photo" src="/images/childrenside/men.png" width="449" height="476" alt="Малыш в центре «МамаДар»">
+            <ol class="kg-benefits__list">
+              <li class="kg-benefits__item"><span class="num-badge">1</span><span class="kg-benefits__text">Формирование социальной адаптации детей: беседы, игровая деятельность, индивидуальная работа, развлечения и тд.</span></li>
+              <li class="kg-benefits__item"><span class="num-badge">2</span><span class="kg-benefits__text">Пятиразовое питание;</span></li>
+              <li class="kg-benefits__item"><span class="num-badge">3</span><span class="kg-benefits__text">Квалифицированный педагогический состав;</span></li>
+              <li class="kg-benefits__item"><span class="num-badge">4</span><span class="kg-benefits__text">Полностью оборудованные классы;</span></li>
+              <li class="kg-benefits__item"><span class="num-badge">5</span><span class="kg-benefits__text">Занятия проходят в светлых и просторных помещениях;</span></li>
+              <li class="kg-benefits__item"><span class="num-badge">6</span><span class="kg-benefits__text">Комфортная обстановка в небольших группах (до 15 человек).</span></li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="kg-about">
+          <h2 class="kg-about__heading">
+            <span class="text-accent--pink">Детский сад-ясли</span> <span class="text-accent--navy">для любознательных</span><br>
+            <span class="text-accent--navy">и активных малышей!</span>
+          </h2>
+          <div class="kg-about__body">
+            <img class="kg-about__photo" src="/images/childrenside/child2.png" width="455" height="456" alt="Дети с раскрашенными руками">
+            <p class="kg-about__text">В развивающем центре «Мамадар» проводятся разнообразные занятия для развития творческого потенциала, умственных и физических навыков ребенка. Опытные педагоги в игровой форме помогают детям осваивать полезные навыки, которые в будущем пригодятся ребенку для формирования целостной личности. Наши воспитанники легко находят общий язык со своими сверстниками, активно проявляют себя в различных мероприятиях, быстро учатся самостоятельно есть, одеваться и ходить в туалет. Наличие факультативов, логопедических занятий и насыщенной культурной программы способствует всестороннему развитию ребенка и гарантирует высокий результат в будущем. Поэтому наши воспитанники лучше адаптируются в новых условиях и отлично проявляют себя во время занятий в школе.</p>
+          </div>
+
+          <p class="kg-cta">
+            <span class="text-accent--pink">Позаботьтесь о будущем вашего ребенка</span><br>
+            <span class="text-accent--navy">прямо сейчас!</span>
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="panel-gallery">
+      {% include 'components/photo-slider.twig' with {
+        id: 'kgSlider',
+        images: [
+          { src: '/images/childrencourses/sliders/one/slide-1.png', alt: 'Занятия в детском саду-яслях «МамаДар»' },
+          { src: '/images/childrencourses/sliders/one/slide-2.png', alt: 'Занятия в детском саду-яслях «МамаДар»' },
+          { src: '/images/childrencourses/sliders/one/slide-3.png', alt: 'Занятия в детском саду-яслях «МамаДар»' },
+          { src: '/images/childrencourses/sliders/one/slide-4.png', alt: 'Занятия в детском саду-яслях «МамаДар»' },
+        ]
+      } %}
+    </div>
+  </div>
+</section>
+{% endblock %}

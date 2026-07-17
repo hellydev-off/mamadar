@@ -1,0 +1,15 @@
+<div class="photo-slider">
+  <div class="swiper" id="{{ id }}">
+    <div class="swiper-wrapper">
+      {% for slide in images %}
+      <div class="swiper-slide"><img src="{{ slide.src }}" alt="{{ slide.alt }}"></div>
+      {% endfor %}
+    </div>
+  </div>
+  <button class="photo-slider__nav photo-slider__nav--prev" id="{{ id }}Prev" type="button" aria-label="Предыдущие фото">
+    <svg viewBox="0 0 8 14" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7 1L1 7l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button class="photo-slider__nav photo-slider__nav--next" id="{{ id }}Next" type="button" aria-label="Следующие фото">
+    <svg viewBox="0 0 8 14" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M1 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+</div>

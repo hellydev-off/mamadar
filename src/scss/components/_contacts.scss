@@ -1,0 +1,177 @@
+// ─── Page tokens ────────────────────────────────────────────────────────────
+$contacts-font-size-heading: 32px;
+$contacts-font-size-text:    24px;
+
+$contacts-color-green:  #2e9e6b;
+$contacts-color-blue:   rgb(4, 118, 184);
+$contacts-color-purple: rgb(95, 39, 126);
+
+.contacts {
+  padding: 48px 0 80px;
+}
+
+.contacts-filial {
+  display: flex;
+  align-items: stretch;
+  gap: 40px;
+  margin-bottom: 56px;
+
+  &--pink { --accent: #{$c-primary}; }
+  &--blue { --accent: #{$contacts-color-blue}; }
+
+  &__col {
+    flex: 1 1 50%;
+    min-width: 0;
+  }
+
+  &__heading {
+    font-family: $font-family-heading;
+    font-size: $contacts-font-size-heading;
+    color: var(--accent);
+    text-transform: uppercase;
+    overflow-wrap: break-word;
+    margin: 0 0 24px;
+
+    &--route { margin-top: 40px; }
+  }
+
+  &__map {
+    flex: 1 1 50%;
+    position: relative;
+    min-height: 480px;
+    border-radius: 24px;
+    overflow: hidden;
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+  }
+}
+
+.contacts-info {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+
+  &__item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+
+    & + & { margin-top: 20px; }
+  }
+
+  &__icon {
+    flex: 0 0 28px;
+    width: 28px;
+    height: 28px;
+    color: var(--accent);
+
+    svg { display: block; width: 100%; height: 100%; }
+  }
+
+  &__text {
+    font-family: $font-family-base;
+    font-size: $contacts-font-size-text;
+    line-height: 1.4;
+    color: $c-text;
+
+    a { color: inherit; }
+    a:hover, a:focus { color: var(--accent); }
+  }
+}
+
+.contacts-social {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+
+  &__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: #fff;
+
+    svg { width: 20px; height: 20px; }
+
+    &:hover, &:focus { opacity: .85; }
+  }
+
+  &__channel {
+    font-family: $font-family-base;
+    font-size: 18px;
+    color: var(--accent);
+    text-decoration: underline;
+    margin-left: 4px;
+
+    &:hover, &:focus { color: var(--accent); opacity: .8; }
+  }
+}
+
+.contacts-route {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  &__item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+
+    & + & { margin-top: 20px; }
+  }
+
+  &__icon {
+    flex: 0 0 28px;
+    width: 28px;
+    height: 28px;
+
+    svg { display: block; width: 100%; height: 100%; }
+
+    &--green  { color: $contacts-color-green; }
+    &--blue   { color: $contacts-color-blue; }
+    &--purple { color: $contacts-color-purple; }
+  }
+
+  &__text {
+    font-family: $font-family-base;
+    font-size: $contacts-font-size-text;
+    line-height: 1.4;
+    color: $c-text;
+
+    b { font-weight: 700; }
+  }
+}
+
+// ─── Responsive ─────────────────────────────────────────────────────────────
+@media (max-width: 991px) {
+  .contacts-filial {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  // flex-basis tracks the main axis, which flips from width to height once
+  // the row above switches to a column direction — pin both columns back to
+  // auto so a 50% width basis doesn't get reinterpreted as a 50% height.
+  .contacts-filial__col,
+  .contacts-filial__map { flex: 1 1 auto; }
+
+  .contacts-filial__map { min-height: 320px; }
+
+  .contacts-filial__heading { font-size: 26px; }
+}
+
+@media (max-width: 767px) {
+  .contacts-info__text,
+  .contacts-route__text { font-size: 18px; }
+}

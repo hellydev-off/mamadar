@@ -1,0 +1,124 @@
+.electives {
+  padding: 48px 0 80px;
+}
+
+.course {
+  & + & {
+    margin-top: 40px;
+    padding-top: 40px;
+    position: relative;
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 120px;
+      height: 4px;
+      border-radius: 2px;
+      background: $c-primary;
+    }
+  }
+
+  &__head {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+  }
+
+  &__photo {
+    flex: 0 0 366px;
+    width: 366px;
+  }
+
+  &__content {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding-top: 8px;
+  }
+
+  &__title {
+    font-family: $font-family-heading;
+    font-weight: normal;
+    font-size: 42px;
+    line-height: 1.2;
+    color: $c-navy;
+    overflow-wrap: break-word;
+    margin: 0 0 24px;
+  }
+
+  &__row {
+    & + & { margin-top: 20px; }
+
+    &--numbered {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+  }
+
+  &__stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 40px;
+
+    &--wide { flex-direction: column; gap: 8px; }
+  }
+
+  &__stat {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    &--wide { flex-direction: row; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  }
+
+  &__stat-label {
+    font-family: $font-family-base;
+    font-size: 24px;
+    color: rgba($c-text, .55);
+  }
+
+  &__stat-value {
+    font-family: $font-family-base;
+    font-size: 24px;
+    font-weight: 700;
+    color: $c-primary;
+    line-height: 1.35;
+  }
+
+  &__button {
+    display: inline-block;
+    font-family: $font-family-base;
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: $c-primary;
+    background: rgba($c-primary, .12);
+    border-radius: 999px;
+    padding: 18px 40px;
+    margin-top: 24px;
+
+    &:hover, &:focus {
+      background: rgba($c-primary, .2);
+      color: $c-primary;
+    }
+  }
+}
+
+// ─── Responsive ─────────────────────────────────────────────────────────────
+@media (max-width: 991px) {
+  .course__head { flex-direction: column; align-items: center; text-align: center; }
+  // flex-basis tracks the main axis, which flips from width to height once
+  // the row above switches to a column direction — pin it back to auto or
+  // the photo's box is forced to the old width value as a height.
+  .course__photo { flex: 0 0 auto; width: 260px; }
+  .course__title { font-size: 30px; }
+  .course__row--numbered { justify-content: center; }
+  .course__stats { justify-content: center; }
+}
+
+@media (max-width: 767px) {
+  .course__stat-label,
+  .course__stat-value { font-size: 18px; }
+}

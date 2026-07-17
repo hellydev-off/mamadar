@@ -1,0 +1,123 @@
+// ─── Page tokens ────────────────────────────────────────────────────────────
+$md-font-size-text: 24px;
+
+.md {
+  padding: 48px 0 80px;
+}
+
+.md-intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  margin-bottom: 48px;
+
+  &__photo {
+    flex: 0 0 340px;
+    width: 340px;
+  }
+
+  &__text {
+    flex: 1 1 auto;
+    font-family: $font-family-base;
+    font-size: $md-font-size-text;
+    line-height: 1.5;
+    color: $c-text;
+
+    p {
+      margin: 0 0 20px;
+      &:last-child { margin-bottom: 0; }
+    }
+  }
+}
+
+.md-story {
+  margin-bottom: 48px;
+
+  &::after {
+    content: '';
+    display: table;
+    clear: both;
+  }
+
+  &__photo {
+    float: right;
+    width: 340px;
+    max-width: 45%;
+    margin: 0 0 24px 40px;
+  }
+
+  &__text {
+    font-family: $font-family-base;
+    font-size: $md-font-size-text;
+    line-height: 1.5;
+    color: $c-text;
+    margin: 0 0 20px;
+
+    // see .ss-intro__text--full for why the trailing paragraph clears the float
+    &--full { clear: both; margin-bottom: 0; }
+  }
+}
+
+.md-video {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 56px;
+
+  &__side {
+    position: relative;
+    z-index: 1;
+    flex: 0 0 auto;
+
+    &--girl { margin-right: -24px; }
+    &--boy  { margin-left: -24px; }
+  }
+
+  &__frame {
+    position: relative;
+    z-index: 0;
+    flex: 1 1 auto;
+    max-width: 704px;
+    border-radius: 24px;
+    overflow: hidden;
+
+    img { width: 100%; height: auto; display: block; }
+  }
+
+  &__play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+
+    svg { display: block; width: 96px; height: 96px; }
+  }
+}
+
+// ─── Responsive ─────────────────────────────────────────────────────────────
+@media (max-width: 991px) {
+  .md-intro { flex-direction: column; align-items: center; text-align: center; }
+  // flex-basis tracks the main axis, which flips from width to height once
+  // the row above switches to a column direction — pin it back to auto or
+  // the photo's box is forced to the old width value as a height.
+  .md-intro__photo { flex: 0 0 auto; width: 260px; }
+
+  .md-video__side { display: none; }
+
+  .md-story__photo {
+    float: none;
+    display: block;
+    width: 260px;
+    max-width: 100%;
+    margin: 0 auto 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .md-intro__text,
+  .md-story__text { font-size: 18px; }
+}

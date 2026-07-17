@@ -1,0 +1,192 @@
+.st {
+  padding: 48px 0 80px;
+}
+
+// ─── Intro ──────────────────────────────────────────────────────────────────
+.st-intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  margin-bottom: 48px;
+
+  &__photo {
+    flex: 0 0 340px;
+    width: 340px;
+  }
+
+  &__text {
+    flex: 1 1 auto;
+    font-family: $font-family-base;
+    font-size: 24px;
+    line-height: 1.5;
+    color: $c-text;
+
+    p { margin: 0 0 20px; &:last-child { margin-bottom: 0; } }
+  }
+}
+
+.st-offer-heading {
+  font-family: $font-family-heading;
+  font-weight: normal;
+  font-size: 36px;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  color: $c-primary;
+  text-align: center;
+  margin: 0 0 40px;
+}
+
+.st-plans {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 48px;
+}
+
+// ─── Decorative panel ───────────────────────────────────────────────────────
+.st-panel {
+  position: relative;
+  overflow: hidden;
+  // matches the SVG's own inner fill — on very tall narrow (mobile) panels
+  // the uniformly-scaled scallop artwork can't reach every edge without
+  // distorting, so this shows through as the fallback instead of the page bg.
+  background-color: rgb(252, 247, 243);
+  // full-bleed: spans the entire viewport width, not just the container —
+  // the .container nested inside re-applies the normal page gutters.
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-bottom: 48px;
+
+  &__bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+  }
+
+  &__inner {
+    position: relative;
+    z-index: 1;
+    padding: 72px 64px;
+  }
+}
+
+// ─── About ──────────────────────────────────────────────────────────────────
+.st-about {
+  display: flex;
+  align-items: flex-start;
+  gap: 48px;
+  margin-bottom: 56px;
+
+  &__photo {
+    // keep the photo at its own natural width instead of forcing it into
+    // a fixed column — this asset is meant to run wide (575px source)
+    flex: 0 0 auto;
+    width: auto;
+    max-width: 575px;
+  }
+
+  &__content { flex: 1 1 auto; min-width: 0; }
+
+  &__heading {
+    font-family: $font-family-heading;
+    font-weight: normal;
+    font-size: 40px;
+    line-height: 1.25;
+    text-transform: uppercase;
+    overflow-wrap: break-word;
+    margin: 0 0 24px;
+  }
+
+  &__text {
+    font-family: $font-family-base;
+    font-size: 24px;
+    line-height: 1.5;
+    color: $c-text;
+    margin: 0;
+  }
+}
+
+// ─── Benefits ───────────────────────────────────────────────────────────────
+.st-benefits {
+  &__heading {
+    font-family: $font-family-heading;
+    font-weight: normal;
+    font-size: 32px;
+    line-height: 1.35;
+    text-transform: uppercase;
+    overflow-wrap: break-word;
+    margin: 0 0 32px;
+  }
+
+  &__list {
+    list-style: none;
+    margin: 0 0 48px;
+    padding: 0;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+
+    & + & { margin-top: 20px; }
+  }
+
+  &__num {
+    flex: 0 0 56px;
+    font-family: $font-family-heading;
+    font-weight: normal;
+    font-size: 62px;
+    line-height: 1;
+    color: rgba($c-primary, .35);
+  }
+
+  &__text {
+    font-family: $font-family-base;
+    font-size: 24px;
+    line-height: 1.4;
+    color: $c-text;
+
+    b { color: $c-primary; font-weight: 700; }
+  }
+}
+
+// ─── Callout overlap ────────────────────────────────────────────────────────
+// this page's callout text is shorter (~3 lines) than the shared default
+// assumes, so it needs a smaller pull-up to land half on/half off the
+// panel — scoped to this page's body class since .callout--overlap's
+// amount is content-specific (see _callout.scss).
+.page-speech-therapist .callout--overlap {
+  margin-top: -130px;
+}
+
+// ─── Responsive ─────────────────────────────────────────────────────────────
+@media (max-width: 991px) {
+  .st-intro { flex-direction: column; align-items: center; text-align: center; }
+  // flex-basis tracks the main axis, which flips from width to height once
+  // the row above switches to a column direction — pin it back to auto or
+  // the photo's box is forced to the old width value as a height.
+  .st-intro__photo { flex: 0 0 auto; width: 260px; }
+
+  .st-panel__inner { padding: 56px 32px; }
+
+  .st-about { flex-direction: column; align-items: center; text-align: center; }
+  .st-about__photo { width: 260px; }
+  .st-about__heading { font-size: 30px; }
+
+  .st-benefits__heading { font-size: 26px; }
+
+  .st-benefits__item { align-items: flex-start; }
+  .st-benefits__num { font-size: 44px; }
+}
+
+@media (max-width: 767px) {
+  .st-intro__text,
+  .st-about__text,
+  .st-benefits__text { font-size: 18px; }
+
+  .st-benefits__item { flex-direction: column; gap: 8px; text-align: center; }
+}

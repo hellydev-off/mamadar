@@ -1,0 +1,134 @@
+// ─── Page tokens ────────────────────────────────────────────────────────────
+$ss-font-family:     $font-family-base;
+$ss-color-title:      #bf3572;
+$ss-color-accent:     $ss-color-title;
+$ss-color-text:       $c-text;
+$ss-color-cloud-peach: rgb(252, 236, 223);
+
+$ss-font-size-title: 52px;
+$ss-font-size-text:  24px;
+$ss-font-size-cloud: 24px;
+
+.ss {
+  padding: 48px 0 80px;
+}
+
+.ss-breadcrumbs {
+  font-family: $ss-font-family;
+  font-size: 14px;
+  color: rgba($ss-color-text, .55);
+  margin-bottom: 28px;
+
+  &__link {
+    color: inherit;
+    &:hover, &:focus { color: $ss-color-accent; }
+  }
+
+  &__sep { margin: 0 8px; }
+
+  &__current { color: $ss-color-text; }
+}
+
+.ss-intro {
+  margin-bottom: 64px;
+
+  &::after {
+    content: '';
+    display: table;
+    clear: both;
+  }
+
+  &__photo {
+    float: left;
+    width: 383px;
+    max-width: 45%;
+    margin: 0 40px 24px 0;
+  }
+
+  &__text {
+    font-family: $ss-font-family;
+    font-size: $ss-font-size-text;
+    line-height: 1.5;
+    color: $ss-color-text;
+    margin: 0;
+
+    // clearing the float (rather than letting this run on from the
+    // first block) sidesteps a Chromium bug where a paragraph that
+    // wraps beside a float and then continues past its bottom edge
+    // can render its trailing line outside the containing block
+    &--full { clear: both; }
+  }
+}
+
+.ss-features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 64px;
+}
+
+.ss-feature {
+  position: relative;
+  flex: 1 1 300px;
+  max-width: 388px;
+  aspect-ratio: 388 / 196;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  &__cloud {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__content {
+    position: relative;
+    z-index: 1;
+    font-family: $ss-font-family;
+    font-size: $ss-font-size-cloud;
+    line-height: 1.3;
+    color: $ss-color-text;
+    padding: 0 32px;
+  }
+
+  &__label { display: block; }
+
+  &__value {
+    display: block;
+    font-weight: 700;
+    color: $ss-color-accent;
+  }
+}
+
+// ─── Responsive ─────────────────────────────────────────────────────────────
+// the float-wrap layout needs a narrow text column to look right (see the
+// Chromium-bug comment above) — below ~991px the container isn't wide enough
+// for that, so the photo drops out of flow before the squeeze sets in.
+@media (max-width: 991px) {
+  .ss-intro__photo {
+    float: none;
+    display: block;
+    width: 260px;
+    max-width: 100%;
+    margin: 0 auto 24px;
+  }
+
+  .ss-features { flex-direction: column; align-items: center; }
+
+  // flex-basis tracks the main axis, which flips from width to height once
+  // the container above switches to a column direction — pin it back to a
+  // plain width or the aspect-ratio box ends up 300px tall with the cloud
+  // letterboxed inside it, reading as a big gap between cards.
+  .ss-feature {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .ss-intro__text { font-size: 18px; }
+}

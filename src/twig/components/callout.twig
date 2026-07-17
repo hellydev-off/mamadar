@@ -1,0 +1,7 @@
+<div class="callout{{ modifier ? ' ' ~ modifier : '' }}">
+  {% include bg|default('components/callout-bg.twig') %}
+  <div class="callout__inner">
+    {% include 'components/icon-exclamation.twig' %}
+    <p class="callout__text">{{ text|raw }}</p>
+  </div>
+</div>
