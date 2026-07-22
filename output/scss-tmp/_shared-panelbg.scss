@@ -1,0 +1,13 @@
+// Extracted from _kindergarten.scss's .kg-panel { &__bg {...} } — the
+// panel-bg.twig component hardcodes class="kg-panel__bg" on its SVG
+// regardless of which page includes it, so any page reusing panel-bg.twig
+// needs this rule even if its own wrapper (.st-panel, etc.) is unrelated.
+.kg-panel__bg {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 110%;
+  height: 100%;
+  transform: translateX(-50%);
+  z-index: 0;
+}

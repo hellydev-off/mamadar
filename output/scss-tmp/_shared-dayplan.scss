@@ -1,0 +1,109 @@
+.day-plan {
+  position: relative;
+  flex: 1 1 380px;
+  // without this, flex items refuse to shrink below the content's own
+  // min-content width (the "Режим ⋯ с 12.00 до 19.00" row) — on narrow
+  // phones that's wider than the viewport and the row spills out of the
+  // card instead of shrinking with it.
+  min-width: 0;
+  max-width: 460px;
+  min-height: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &__cloud {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+  }
+
+  &__content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    padding: 40px 56px;
+  }
+
+  &__title {
+    font-family: $font-family-heading;
+    font-weight: normal;
+    font-size: 32px;
+    text-transform: uppercase;
+    overflow-wrap: break-word;
+    margin: 0 0 24px;
+  }
+
+  &__row {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+    margin-bottom: 16px;
+
+    &:last-child { margin-bottom: 0; }
+  }
+
+  &__label {
+    flex-shrink: 0;
+    font-family: $font-family-base;
+    font-size: 20px;
+    color: $c-text;
+  }
+
+  &__dots {
+    flex: 1 1 auto;
+    min-width: 16px;
+    height: 0;
+    margin-bottom: 5px;
+    border-bottom: 2px dotted rgba($c-text, .3);
+  }
+
+  &__value {
+    flex-shrink: 0;
+    font-family: $font-family-base;
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  &__button {
+    display: inline-block;
+    margin-top: 32px;
+    padding: 16px 44px;
+    border-radius: 999px;
+    font-family: $font-family-base;
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #fff;
+  }
+
+  &--full {
+    .day-plan__title,
+    .day-plan__value { color: $c-primary; }
+    .day-plan__button { background: $c-primary; &:hover, &:focus { background: darken($c-primary, 8%); color: #fff; } }
+  }
+
+  &--half {
+    .day-plan__title,
+    .day-plan__value { color: $c-navy; }
+    .day-plan__button { background: $c-navy; &:hover, &:focus { background: darken($c-navy, 8%); color: #fff; } }
+  }
+}
+
+// responsive fragments (from _kindergarten.scss @media blocks)
+@media (max-width: 767px) {
+  .day-plan__content { padding: 32px 28px; }
+}
+@media (max-width: 420px) {
+  .day-plan__row {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  .day-plan__dots { display: none; }
+
+  .day-plan__label,
+  .day-plan__value { flex: 1 1 100%; }
+}

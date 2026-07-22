@@ -16,8 +16,8 @@ $contacts-color-purple: rgb(95, 39, 126);
   gap: 40px;
   margin-bottom: 56px;
 
-  &--pink { --accent: #{$c-primary}; }
-  &--blue { --accent: #{$contacts-color-blue}; }
+  &--pink { --accent: #{$c-primary}; --accent-soft: #{rgba($c-primary, .1)}; }
+  &--blue { --accent: #{$contacts-color-blue}; --accent-soft: #{rgba($contacts-color-blue, .1)}; }
 
   &__col {
     flex: 1 1 50%;
@@ -95,23 +95,29 @@ $contacts-color-purple: rgb(95, 39, 126);
     display: flex;
     align-items: center;
     justify-content: center;
-    flex: 0 0 44px;
-    width: 44px;
-    height: 44px;
+    flex: 0 0 64px;
+    width: 64px;
+    height: 64px;
     border-radius: 50%;
-    background: var(--accent);
-    color: #fff;
+    background: var(--accent-soft);
+    color: var(--accent);
 
-    svg { width: 20px; height: 20px; }
+    svg { width: 48px; height: 48px; }
 
-    &:hover, &:focus { opacity: .85; }
+    &:hover, &:focus { opacity: .7; }
   }
 
   &__channel {
+    display: inline-flex;
+    align-items: center;
+    height: 60px;
+    padding: 0 24px;
+    border-radius: 999px;
+    background: var(--accent-soft);
     font-family: $font-family-base;
     font-size: 18px;
     color: var(--accent);
-    text-decoration: underline;
+    text-decoration: none;
     margin-left: 4px;
 
     &:hover, &:focus { color: var(--accent); opacity: .8; }

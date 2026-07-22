@@ -1,0 +1,382 @@
+@font-face {
+  font-family: "LeFunFont" !important;
+  src: url("https://mamadar.ru/wp-content/themes/mamaDarTheme/fonts/LeFunFont.woff") format("woff"), url("https://mamadar.ru/wp-content/themes/mamaDarTheme/fonts/LeFunFont.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+.mamadar-contacts *,
+.mamadar-contacts *::before,
+.mamadar-contacts *::after {
+  box-sizing: border-box;
+}
+
+.mamadar-contacts {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 16px;
+  color: #2d2d2d;
+  background: #fff;
+}
+
+.mamadar-contacts a {
+  color: #bf3572;
+  text-decoration: none;
+}
+.mamadar-contacts a:hover,
+.mamadar-contacts a:focus {
+  color: rgb(151, 42, 90);
+  text-decoration: none;
+}
+
+.mamadar-contacts img {
+  max-width: 100%;
+  display: block;
+}
+
+.mamadar-contacts img[width][height] {
+  height: auto;
+}
+
+.mamadar-contacts .main-content {
+  min-height: 400px;
+}
+
+.mamadar-contacts.nav-open {
+  overflow: hidden;
+}
+
+.mamadar-contacts .svg-icon {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.mamadar-contacts .text-accent--pink {
+  color: #bf3572;
+}
+.mamadar-contacts .text-accent--navy {
+  color: #1b2a4a;
+}
+
+.mamadar-contacts .panel-gallery {
+  position: relative;
+  padding-top: 40px;
+  margin-top: 8px;
+}
+.mamadar-contacts .panel-gallery::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120px;
+  height: 4px;
+  border-radius: 2px;
+  background: #bf3572;
+}
+
+.mamadar-contacts .num-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #bf3572;
+  border-radius: 50%;
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  font-size: 20px;
+  color: #bf3572;
+}
+
+.mamadar-contacts .page-title {
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  font-size: 52px;
+  line-height: 1.12;
+  color: #bf3572;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  margin: 0 0 40px;
+}
+.mamadar-contacts .page-title__accent {
+  color: #1b2a4a;
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+
+@media (max-width: 991px) {
+  .mamadar-contacts .page-title {
+    font-size: 38px;
+  }
+}
+@media (max-width: 767px) {
+  .mamadar-contacts .page-title {
+    font-size: 30px;
+  }
+}
+.mamadar-contacts .container {
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+.mamadar-contacts .container::before,
+.mamadar-contacts .container::after {
+  display: table;
+  content: " ";
+}
+.mamadar-contacts .container::after {
+  clear: both;
+}
+
+@media (min-width: 768px) {
+  .mamadar-contacts .container {
+    width: 750px;
+  }
+}
+@media (min-width: 992px) {
+  .mamadar-contacts .container {
+    width: 970px;
+  }
+}
+@media (min-width: 1200px) {
+  .mamadar-contacts .container {
+    width: 1170px;
+  }
+}
+.mamadar-contacts .contacts {
+  padding: 48px 0 80px;
+}
+
+.mamadar-contacts .contacts-filial {
+  display: flex;
+  align-items: stretch;
+  gap: 40px;
+  margin-bottom: 56px;
+}
+.mamadar-contacts .contacts-filial--pink {
+  --accent: #bf3572;
+  --accent-soft: rgba(191, 53, 114, 0.1);
+}
+.mamadar-contacts .contacts-filial--blue {
+  --accent: rgb(4, 118, 184);
+  --accent-soft: rgba(4, 118, 184, 0.1);
+}
+.mamadar-contacts .contacts-filial__col {
+  flex: 1 1 50%;
+  min-width: 0;
+}
+.mamadar-contacts .contacts-filial__heading {
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  font-size: 32px;
+  color: var(--accent);
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  margin: 0 0 24px;
+}
+.mamadar-contacts .contacts-filial__heading--route {
+  margin-top: 40px;
+}
+.mamadar-contacts .contacts-filial__map {
+  flex: 1 1 50%;
+  position: relative;
+  min-height: 480px;
+  border-radius: 24px;
+  overflow: hidden;
+}
+.mamadar-contacts .contacts-filial__map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.mamadar-contacts .contacts-info {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+}
+.mamadar-contacts .contacts-info__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+.mamadar-contacts .contacts-info__item + .contacts-info__item {
+  margin-top: 20px;
+}
+.mamadar-contacts .contacts-info__icon {
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  color: var(--accent);
+}
+.mamadar-contacts .contacts-info__icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.mamadar-contacts .contacts-info__text {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  line-height: 1.4;
+  color: #2d2d2d;
+}
+.mamadar-contacts .contacts-info__text a {
+  color: inherit;
+}
+.mamadar-contacts .contacts-info__text a:hover,
+.mamadar-contacts .contacts-info__text a:focus {
+  color: var(--accent);
+}
+
+.mamadar-contacts .contacts-social {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.mamadar-contacts .contacts-social__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 64px;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.mamadar-contacts .contacts-social__icon svg {
+  width: 48px;
+  height: 48px;
+}
+.mamadar-contacts .contacts-social__icon:hover,
+.mamadar-contacts .contacts-social__icon:focus {
+  opacity: 0.7;
+}
+.mamadar-contacts .contacts-social__channel {
+  display: inline-flex;
+  align-items: center;
+  height: 60px;
+  padding: 0 24px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 18px;
+  color: var(--accent);
+  text-decoration: none;
+  margin-left: 4px;
+}
+.mamadar-contacts .contacts-social__channel:hover,
+.mamadar-contacts .contacts-social__channel:focus {
+  color: var(--accent);
+  opacity: 0.8;
+}
+
+.mamadar-contacts .contacts-route {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.mamadar-contacts .contacts-route__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+.mamadar-contacts .contacts-route__item + .contacts-route__item {
+  margin-top: 20px;
+}
+.mamadar-contacts .contacts-route__icon {
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+}
+.mamadar-contacts .contacts-route__icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.mamadar-contacts .contacts-route__icon--green {
+  color: #2e9e6b;
+}
+.mamadar-contacts .contacts-route__icon--blue {
+  color: rgb(4, 118, 184);
+}
+.mamadar-contacts .contacts-route__icon--purple {
+  color: rgb(95, 39, 126);
+}
+.mamadar-contacts .contacts-route__text {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  line-height: 1.4;
+  color: #2d2d2d;
+}
+.mamadar-contacts .contacts-route__text b {
+  font-weight: 700;
+}
+
+@media (max-width: 991px) {
+  .mamadar-contacts .contacts-filial {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .mamadar-contacts .contacts-filial__col,
+.mamadar-contacts .contacts-filial__map {
+    flex: 1 1 auto;
+  }
+  .mamadar-contacts .contacts-filial__map {
+    min-height: 320px;
+  }
+  .mamadar-contacts .contacts-filial__heading {
+    font-size: 26px;
+  }
+}
+@media (max-width: 767px) {
+  .mamadar-contacts .contacts-info__text,
+.mamadar-contacts .contacts-route__text {
+    font-size: 18px;
+  }
+}
+.mamadar-contacts .cta-cloud {
+  position: relative;
+  margin: 24px 0 56px;
+}
+.mamadar-contacts .cta-cloud__cloud {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.mamadar-contacts .cta-cloud__label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 0;
+  padding: 0 24px;
+  text-align: center;
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  font-style: italic;
+  color: #2d2d2d;
+}
+.mamadar-contacts .cta-cloud__heart {
+  flex-shrink: 0;
+}
+.mamadar-contacts .cta-cloud__accent {
+  color: #bf3572;
+  font-weight: 700;
+  font-style: normal;
+  margin-right: 6px;
+}
+
+@media (max-width: 767px) {
+  .mamadar-contacts .cta-cloud__label {
+    position: static;
+    padding: 16px;
+    font-size: 18px;
+  }
+  .mamadar-contacts .cta-cloud__cloud {
+    display: none;
+  }
+}

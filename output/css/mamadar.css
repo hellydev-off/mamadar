@@ -1,0 +1,348 @@
+@font-face {
+  font-family: "LeFunFont" !important;
+  src: url("https://mamadar.ru/wp-content/themes/mamaDarTheme/fonts/LeFunFont.woff") format("woff"), url("https://mamadar.ru/wp-content/themes/mamaDarTheme/fonts/LeFunFont.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+.mamadar-mamadar *,
+.mamadar-mamadar *::before,
+.mamadar-mamadar *::after {
+  box-sizing: border-box;
+}
+
+.mamadar-mamadar {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 16px;
+  color: #2d2d2d;
+  background: #fff;
+}
+
+.mamadar-mamadar a {
+  color: #bf3572;
+  text-decoration: none;
+}
+.mamadar-mamadar a:hover,
+.mamadar-mamadar a:focus {
+  color: rgb(151, 42, 90);
+  text-decoration: none;
+}
+
+.mamadar-mamadar img {
+  max-width: 100%;
+  display: block;
+}
+
+.mamadar-mamadar img[width][height] {
+  height: auto;
+}
+
+.mamadar-mamadar .main-content {
+  min-height: 400px;
+}
+
+.mamadar-mamadar.nav-open {
+  overflow: hidden;
+}
+
+.mamadar-mamadar .svg-icon {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.mamadar-mamadar .text-accent--pink {
+  color: #bf3572;
+}
+.mamadar-mamadar .text-accent--navy {
+  color: #1b2a4a;
+}
+
+.mamadar-mamadar .panel-gallery {
+  position: relative;
+  padding-top: 40px;
+  margin-top: 8px;
+}
+.mamadar-mamadar .panel-gallery::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120px;
+  height: 4px;
+  border-radius: 2px;
+  background: #bf3572;
+}
+
+.mamadar-mamadar .num-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #bf3572;
+  border-radius: 50%;
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  font-size: 20px;
+  color: #bf3572;
+}
+
+.mamadar-mamadar .page-title {
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  font-size: 52px;
+  line-height: 1.12;
+  color: #bf3572;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  margin: 0 0 40px;
+}
+.mamadar-mamadar .page-title__accent {
+  color: #1b2a4a;
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+
+@media (max-width: 991px) {
+  .mamadar-mamadar .page-title {
+    font-size: 38px;
+  }
+}
+@media (max-width: 767px) {
+  .mamadar-mamadar .page-title {
+    font-size: 30px;
+  }
+}
+.mamadar-mamadar .container {
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+.mamadar-mamadar .container::before,
+.mamadar-mamadar .container::after {
+  display: table;
+  content: " ";
+}
+.mamadar-mamadar .container::after {
+  clear: both;
+}
+
+@media (min-width: 768px) {
+  .mamadar-mamadar .container {
+    width: 750px;
+  }
+}
+@media (min-width: 992px) {
+  .mamadar-mamadar .container {
+    width: 970px;
+  }
+}
+@media (min-width: 1200px) {
+  .mamadar-mamadar .container {
+    width: 1170px;
+  }
+}
+.mamadar-mamadar .md {
+  padding: 48px 0 80px;
+}
+
+.mamadar-mamadar .md-intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  margin-bottom: 48px;
+}
+.mamadar-mamadar .md-intro__photo {
+  flex: 0 0 340px;
+  width: 340px;
+}
+.mamadar-mamadar .md-intro__text {
+  flex: 1 1 auto;
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  line-height: 1.5;
+  color: #2d2d2d;
+}
+.mamadar-mamadar .md-intro__text p {
+  margin: 0 0 20px;
+}
+.mamadar-mamadar .md-intro__text p:last-child {
+  margin-bottom: 0;
+}
+
+.mamadar-mamadar .md-story {
+  margin-bottom: 48px;
+}
+.mamadar-mamadar .md-story::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+.mamadar-mamadar .md-story__photo {
+  float: right;
+  width: 340px;
+  max-width: 45%;
+  margin: 0 0 24px 40px;
+}
+.mamadar-mamadar .md-story__text {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  line-height: 1.5;
+  color: #2d2d2d;
+  margin: 0 0 20px;
+}
+.mamadar-mamadar .md-story__text--full {
+  clear: both;
+  margin-bottom: 0;
+}
+
+.mamadar-mamadar .md-video {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 56px;
+}
+.mamadar-mamadar .md-video__side {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 auto;
+}
+.mamadar-mamadar .md-video__side--girl {
+  margin-right: -24px;
+}
+.mamadar-mamadar .md-video__side--boy {
+  margin-left: -24px;
+}
+.mamadar-mamadar .md-video__frame {
+  position: relative;
+  z-index: 0;
+  flex: 1 1 auto;
+  max-width: 704px;
+  border-radius: 24px;
+  overflow: hidden;
+}
+.mamadar-mamadar .md-video__frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.mamadar-mamadar .md-video__play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.mamadar-mamadar .md-video__play svg {
+  display: block;
+  width: 96px;
+  height: 96px;
+}
+
+@media (max-width: 991px) {
+  .mamadar-mamadar .md-intro {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .mamadar-mamadar .md-intro__photo {
+    flex: 0 0 auto;
+    width: 260px;
+  }
+  .mamadar-mamadar .md-video__side {
+    display: none;
+  }
+  .mamadar-mamadar .md-story__photo {
+    float: none;
+    display: block;
+    width: 260px;
+    max-width: 100%;
+    margin: 0 auto 20px;
+  }
+}
+@media (max-width: 767px) {
+  .mamadar-mamadar .md-intro__text,
+.mamadar-mamadar .md-story__text {
+    font-size: 18px;
+  }
+}
+.mamadar-mamadar .cta-cloud {
+  position: relative;
+  margin: 24px 0 56px;
+}
+.mamadar-mamadar .cta-cloud__cloud {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.mamadar-mamadar .cta-cloud__label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 0;
+  padding: 0 24px;
+  text-align: center;
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  font-style: italic;
+  color: #2d2d2d;
+}
+.mamadar-mamadar .cta-cloud__heart {
+  flex-shrink: 0;
+}
+.mamadar-mamadar .cta-cloud__accent {
+  color: #bf3572;
+  font-weight: 700;
+  font-style: normal;
+  margin-right: 6px;
+}
+
+@media (max-width: 767px) {
+  .mamadar-mamadar .cta-cloud__label {
+    position: static;
+    padding: 16px;
+    font-size: 18px;
+  }
+  .mamadar-mamadar .cta-cloud__cloud {
+    display: none;
+  }
+}
+.mamadar-mamadar .gallery {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-bottom: 24px;
+}
+.mamadar-mamadar .gallery__item {
+  flex: 1 1 calc(25% - 18px);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.mamadar-mamadar .gallery__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.mamadar-mamadar .gallery::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 120px;
+  height: 4px;
+  border-radius: 2px;
+  background: #bf3572;
+}
+
+@media (max-width: 767px) {
+  .mamadar-mamadar .gallery__item {
+    flex: 1 1 calc(50% - 12px);
+  }
+}

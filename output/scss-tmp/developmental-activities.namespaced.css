@@ -1,0 +1,488 @@
+@font-face {
+  font-family: "LeFunFont" !important;
+  src: url("https://mamadar.ru/wp-content/themes/mamaDarTheme/fonts/LeFunFont.woff") format("woff"), url("https://mamadar.ru/wp-content/themes/mamaDarTheme/fonts/LeFunFont.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+.mamadar-developmental-activities *,
+.mamadar-developmental-activities *::before,
+.mamadar-developmental-activities *::after {
+  box-sizing: border-box;
+}
+
+.mamadar-developmental-activities {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 16px;
+  color: #2d2d2d;
+  background: #fff;
+}
+
+.mamadar-developmental-activities a {
+  color: #bf3572;
+  text-decoration: none;
+}
+.mamadar-developmental-activities a:hover,
+.mamadar-developmental-activities a:focus {
+  color: rgb(151, 42, 90);
+  text-decoration: none;
+}
+
+.mamadar-developmental-activities img {
+  max-width: 100%;
+  display: block;
+}
+
+.mamadar-developmental-activities img[width][height] {
+  height: auto;
+}
+
+.mamadar-developmental-activities .main-content {
+  min-height: 400px;
+}
+
+.mamadar-developmental-activities.nav-open {
+  overflow: hidden;
+}
+
+.mamadar-developmental-activities .svg-icon {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.mamadar-developmental-activities .text-accent--pink {
+  color: #bf3572;
+}
+.mamadar-developmental-activities .text-accent--navy {
+  color: #1b2a4a;
+}
+
+.mamadar-developmental-activities .panel-gallery {
+  position: relative;
+  padding-top: 40px;
+  margin-top: 8px;
+}
+.mamadar-developmental-activities .panel-gallery::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120px;
+  height: 4px;
+  border-radius: 2px;
+  background: #bf3572;
+}
+
+.mamadar-developmental-activities .num-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #bf3572;
+  border-radius: 50%;
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  font-size: 20px;
+  color: #bf3572;
+}
+
+.mamadar-developmental-activities .page-title {
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  font-size: 52px;
+  line-height: 1.12;
+  color: #bf3572;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  margin: 0 0 40px;
+}
+.mamadar-developmental-activities .page-title__accent {
+  color: #1b2a4a;
+}
+
+@media (max-width: 991px) {
+  .mamadar-developmental-activities .page-title {
+    font-size: 38px;
+  }
+}
+@media (max-width: 767px) {
+  .mamadar-developmental-activities .page-title {
+    font-size: 30px;
+  }
+}
+.mamadar-developmental-activities .container {
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+.mamadar-developmental-activities .container::before,
+.mamadar-developmental-activities .container::after {
+  display: table;
+  content: " ";
+}
+.mamadar-developmental-activities .container::after {
+  clear: both;
+}
+
+@media (min-width: 768px) {
+  .mamadar-developmental-activities .container {
+    width: 750px;
+  }
+}
+@media (min-width: 992px) {
+  .mamadar-developmental-activities .container {
+    width: 970px;
+  }
+}
+@media (min-width: 1200px) {
+  .mamadar-developmental-activities .container {
+    width: 1170px;
+  }
+}
+.mamadar-developmental-activities .da {
+  padding: 48px 0 80px;
+}
+
+.mamadar-developmental-activities .da-button {
+  display: inline-block;
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #bf3572;
+  background: rgba(191, 53, 114, 0.12);
+  border-radius: 999px;
+  padding: 18px 40px;
+  margin-top: 24px;
+}
+.mamadar-developmental-activities .da-button:hover,
+.mamadar-developmental-activities .da-button:focus {
+  background: rgba(191, 53, 114, 0.2);
+  color: #bf3572;
+}
+
+.mamadar-developmental-activities .da-intro {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 48px;
+}
+.mamadar-developmental-activities .da-intro__col {
+  flex: 1 1 auto;
+}
+.mamadar-developmental-activities .da-intro__text {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  line-height: 1.5;
+  color: #2d2d2d;
+  margin: 0;
+}
+.mamadar-developmental-activities .da-intro__photo {
+  flex: 0 0 340px;
+  width: 340px;
+}
+
+.mamadar-developmental-activities .da-panel {
+  position: relative;
+  overflow: hidden;
+  background-color: rgb(252, 247, 243);
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-bottom: 48px;
+}
+.mamadar-developmental-activities .da-panel__bg {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 110%;
+  height: 100%;
+  transform: translateX(-50%);
+  z-index: 0;
+}
+.mamadar-developmental-activities .da-panel__inner {
+  position: relative;
+  z-index: 1;
+  padding: 72px 64px;
+}
+
+.mamadar-developmental-activities .da-heading {
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  font-weight: normal;
+  font-size: 36px;
+  line-height: 1.3;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  margin: 0 0 40px;
+}
+.mamadar-developmental-activities .da-heading--about {
+  margin-bottom: 32px;
+}
+
+.mamadar-developmental-activities .da-card__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.mamadar-developmental-activities .da-card__list li {
+  position: relative;
+  padding-left: 26px;
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  line-height: 1.4;
+  color: #2d2d2d;
+}
+.mamadar-developmental-activities .da-card__list li + li {
+  margin-top: 12px;
+}
+.mamadar-developmental-activities .da-card__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 10px;
+  height: 10px;
+  border: 2px solid #bf3572;
+  border-radius: 50%;
+}
+
+.mamadar-developmental-activities .da-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 56px;
+}
+
+.mamadar-developmental-activities .da-card {
+  flex: 1 1 260px;
+  min-width: 0;
+}
+.mamadar-developmental-activities .da-card__photo {
+  width: 100%;
+  max-width: 338px;
+  margin-bottom: 24px;
+}
+.mamadar-developmental-activities .da-card__title {
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  font-weight: normal;
+  font-size: 24px;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  color: #bf3572;
+  margin: 0 0 16px;
+}
+
+.mamadar-developmental-activities .da-combined {
+  margin-bottom: 56px;
+}
+.mamadar-developmental-activities .da-combined__title {
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  font-weight: normal;
+  font-size: 24px;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  color: #bf3572;
+  margin: 0 0 24px;
+}
+.mamadar-developmental-activities .da-combined__body {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 40px;
+}
+.mamadar-developmental-activities .da-combined__photo {
+  flex: 0 0 340px;
+  width: 340px;
+}
+.mamadar-developmental-activities .da-combined__col {
+  flex: 1 1 260px;
+  min-width: 0;
+}
+.mamadar-developmental-activities .da-combined__subtitle {
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  font-weight: normal;
+  font-size: 24px;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  color: #bf3572;
+  margin: 0 0 16px;
+}
+.mamadar-developmental-activities .da-combined__col--blue .da-combined__subtitle {
+  color: rgb(4, 118, 184);
+}
+.mamadar-developmental-activities .da-combined__col--blue .da-card__list li::before {
+  border-color: rgb(4, 118, 184);
+}
+
+.mamadar-developmental-activities .callout--overlap {
+  margin-top: -140px;
+}
+
+.mamadar-developmental-activities .da-about {
+  margin-bottom: 56px;
+}
+.mamadar-developmental-activities .da-about__body::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+.mamadar-developmental-activities .da-about__photo {
+  float: right;
+  width: 340px;
+  max-width: 40%;
+  margin: 0 0 24px 40px;
+}
+.mamadar-developmental-activities .da-about__text {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  line-height: 1.5;
+  color: #2d2d2d;
+  margin: 0;
+}
+
+@media (max-width: 991px) {
+  .mamadar-developmental-activities .da-intro {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .mamadar-developmental-activities .da-intro__photo {
+    flex: 0 0 auto;
+    width: 260px;
+  }
+  .mamadar-developmental-activities .da-panel__inner {
+    padding: 56px 32px;
+  }
+  .mamadar-developmental-activities .da-heading {
+    font-size: 28px;
+  }
+  .mamadar-developmental-activities .da-cards {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .mamadar-developmental-activities .da-card {
+    flex: 0 0 auto;
+  }
+  .mamadar-developmental-activities .da-card__list {
+    text-align: left;
+  }
+  .mamadar-developmental-activities .da-combined__body {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .mamadar-developmental-activities .da-combined__photo {
+    flex: 0 0 auto;
+  }
+  .mamadar-developmental-activities .da-combined__col {
+    flex: 0 0 auto;
+  }
+  .mamadar-developmental-activities .da-combined__col .da-card__list {
+    text-align: left;
+  }
+  .mamadar-developmental-activities .da-about__photo {
+    float: none;
+    display: block;
+    width: 220px;
+    max-width: 100%;
+    margin: 0 auto 20px;
+  }
+}
+@media (max-width: 767px) {
+  .mamadar-developmental-activities .da-intro__text,
+.mamadar-developmental-activities .da-card__list li,
+.mamadar-developmental-activities .da-about__text {
+    font-size: 18px;
+  }
+}
+.mamadar-developmental-activities .callout {
+  position: relative;
+  z-index: 2;
+  margin: 40px 0 48px;
+}
+.mamadar-developmental-activities .callout__cloud {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.mamadar-developmental-activities .callout__inner {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding: 48px 64px;
+}
+.mamadar-developmental-activities .callout__icon {
+  flex: 0 0 56px;
+  width: 56px;
+  height: 56px;
+}
+.mamadar-developmental-activities .callout__text {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 20px;
+  line-height: 1.45;
+  color: #2d2d2d;
+  margin: 0;
+}
+.mamadar-developmental-activities .callout__text b {
+  font-weight: 700;
+  color: #bf3572;
+}
+
+.mamadar-developmental-activities .callout--overlap {
+  margin-top: -120px;
+}
+
+@media (max-width: 991px) {
+  .mamadar-developmental-activities .callout__inner {
+    position: static;
+    flex-direction: column;
+    text-align: center;
+    padding: 32px 24px;
+  }
+  .mamadar-developmental-activities .callout__cloud {
+    display: none;
+  }
+  .mamadar-developmental-activities .callout {
+    background: rgb(255, 237, 223);
+    border-radius: 24px;
+  }
+  .mamadar-developmental-activities .callout--overlap {
+    margin-top: 0;
+  }
+}
+.mamadar-developmental-activities .gallery {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-bottom: 24px;
+}
+.mamadar-developmental-activities .gallery__item {
+  flex: 1 1 calc(25% - 18px);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.mamadar-developmental-activities .gallery__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.mamadar-developmental-activities .gallery::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 120px;
+  height: 4px;
+  border-radius: 2px;
+  background: #bf3572;
+}
+
+@media (max-width: 767px) {
+  .mamadar-developmental-activities .gallery__item {
+    flex: 1 1 calc(50% - 12px);
+  }
+}

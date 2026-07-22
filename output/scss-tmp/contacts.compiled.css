@@ -1,0 +1,376 @@
+@font-face {
+  font-family: "LeFunFont";
+  src: url("/fonts/lefunfont/LeFunFont.woff2") format("woff2"), url("/fonts/lefunfont/LeFunFont.woff") format("woff"), url("/fonts/lefunfont/LeFunFont.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 16px;
+  color: #2d2d2d;
+  background: #fff;
+}
+
+a {
+  color: #bf3572;
+  text-decoration: none;
+}
+a:hover, a:focus {
+  color: rgb(151.0778688525, 41.9221311475, 90.1721311475);
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+img[width][height] {
+  height: auto;
+}
+
+.main-content {
+  min-height: 400px;
+}
+
+body.nav-open {
+  overflow: hidden;
+}
+
+.svg-icon {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.text-accent--pink {
+  color: #bf3572;
+}
+.text-accent--navy {
+  color: #1b2a4a;
+}
+
+.panel-gallery {
+  position: relative;
+  padding-top: 40px;
+  margin-top: 8px;
+}
+.panel-gallery::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120px;
+  height: 4px;
+  border-radius: 2px;
+  background: #bf3572;
+}
+
+.num-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #bf3572;
+  border-radius: 50%;
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 20px;
+  color: #bf3572;
+}
+
+.page-title {
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 52px;
+  line-height: 1.12;
+  color: #bf3572;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  margin: 0 0 40px;
+}
+.page-title__accent {
+  color: #1b2a4a;
+}
+
+@media (max-width: 991px) {
+  .page-title {
+    font-size: 38px;
+  }
+}
+@media (max-width: 767px) {
+  .page-title {
+    font-size: 30px;
+  }
+}
+.container {
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+.container::before, .container::after {
+  display: table;
+  content: " ";
+}
+.container::after {
+  clear: both;
+}
+
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
+}
+.contacts {
+  padding: 48px 0 80px;
+}
+
+.contacts-filial {
+  display: flex;
+  align-items: stretch;
+  gap: 40px;
+  margin-bottom: 56px;
+}
+.contacts-filial--pink {
+  --accent: #bf3572;
+  --accent-soft: rgba(191, 53, 114, 0.1);
+}
+.contacts-filial--blue {
+  --accent: rgb(4, 118, 184);
+  --accent-soft: rgba(4, 118, 184, 0.1);
+}
+.contacts-filial__col {
+  flex: 1 1 50%;
+  min-width: 0;
+}
+.contacts-filial__heading {
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 32px;
+  color: var(--accent);
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  margin: 0 0 24px;
+}
+.contacts-filial__heading--route {
+  margin-top: 40px;
+}
+.contacts-filial__map {
+  flex: 1 1 50%;
+  position: relative;
+  min-height: 480px;
+  border-radius: 24px;
+  overflow: hidden;
+}
+.contacts-filial__map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.contacts-info {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+}
+.contacts-info__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+.contacts-info__item + .contacts-info__item {
+  margin-top: 20px;
+}
+.contacts-info__icon {
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  color: var(--accent);
+}
+.contacts-info__icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.contacts-info__text {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  line-height: 1.4;
+  color: #2d2d2d;
+}
+.contacts-info__text a {
+  color: inherit;
+}
+.contacts-info__text a:hover, .contacts-info__text a:focus {
+  color: var(--accent);
+}
+
+.contacts-social {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.contacts-social__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 64px;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.contacts-social__icon svg {
+  width: 48px;
+  height: 48px;
+}
+.contacts-social__icon:hover, .contacts-social__icon:focus {
+  opacity: 0.7;
+}
+.contacts-social__channel {
+  display: inline-flex;
+  align-items: center;
+  height: 60px;
+  padding: 0 24px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 18px;
+  color: var(--accent);
+  text-decoration: none;
+  margin-left: 4px;
+}
+.contacts-social__channel:hover, .contacts-social__channel:focus {
+  color: var(--accent);
+  opacity: 0.8;
+}
+
+.contacts-route {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.contacts-route__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+.contacts-route__item + .contacts-route__item {
+  margin-top: 20px;
+}
+.contacts-route__icon {
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+}
+.contacts-route__icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.contacts-route__icon--green {
+  color: #2e9e6b;
+}
+.contacts-route__icon--blue {
+  color: rgb(4, 118, 184);
+}
+.contacts-route__icon--purple {
+  color: rgb(95, 39, 126);
+}
+.contacts-route__text {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  line-height: 1.4;
+  color: #2d2d2d;
+}
+.contacts-route__text b {
+  font-weight: 700;
+}
+
+@media (max-width: 991px) {
+  .contacts-filial {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .contacts-filial__col,
+  .contacts-filial__map {
+    flex: 1 1 auto;
+  }
+  .contacts-filial__map {
+    min-height: 320px;
+  }
+  .contacts-filial__heading {
+    font-size: 26px;
+  }
+}
+@media (max-width: 767px) {
+  .contacts-info__text,
+  .contacts-route__text {
+    font-size: 18px;
+  }
+}
+.cta-cloud {
+  position: relative;
+  margin: 24px 0 56px;
+}
+.cta-cloud__cloud {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.cta-cloud__label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 0;
+  padding: 0 24px;
+  text-align: center;
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  font-style: italic;
+  color: #2d2d2d;
+}
+.cta-cloud__heart {
+  flex-shrink: 0;
+}
+.cta-cloud__accent {
+  color: #bf3572;
+  font-weight: 700;
+  font-style: normal;
+  margin-right: 6px;
+}
+
+@media (max-width: 767px) {
+  .cta-cloud__label {
+    position: static;
+    padding: 16px;
+    font-size: 18px;
+  }
+  .cta-cloud__cloud {
+    display: none;
+  }
+}

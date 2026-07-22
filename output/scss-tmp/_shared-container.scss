@@ -1,0 +1,32 @@
+// Every page wraps its content in a Bootstrap 3 <div class="container">
+// for centering/max-width — this is the one piece of Bootstrap's grid that
+// is structurally load-bearing (not just default theming), so it's kept
+// even though the rest of Bootstrap is intentionally dropped. Values match
+// bootstrap-sass's default .container exactly (verified against the full
+// site build's dist/css/main.css).
+.container {
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+
+  &::before,
+  &::after {
+    display: table;
+    content: ' ';
+  }
+
+  &::after {
+    clear: both;
+  }
+}
+
+@media (min-width: 768px) {
+  .container { width: 750px; }
+}
+@media (min-width: 992px) {
+  .container { width: 970px; }
+}
+@media (min-width: 1200px) {
+  .container { width: 1170px; }
+}

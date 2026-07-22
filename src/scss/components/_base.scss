@@ -41,8 +41,8 @@ body.nav-open { overflow: hidden; }
 }
 
 .text-accent {
-  &--pink { color: $c-primary; }
-  &--navy { color: $c-navy; }
+  &--pink { color: $c-primary; font-family: $font-family-heading; }
+  &--navy { color: $c-navy; font-family: $font-family-heading; }
 }
 
 // gallery/photo block sitting on plain white right below a decorative panel
@@ -86,7 +86,7 @@ body.nav-open { overflow: hidden; }
   overflow-wrap: break-word;
   margin: 0 0 40px;
 
-  &__accent { color: $c-navy; }
+  &__accent { color: $c-navy; font-family: $font-family-heading; }
 }
 
 @media (max-width: 991px) {

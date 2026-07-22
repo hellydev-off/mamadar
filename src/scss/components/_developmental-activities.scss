@@ -1,3 +1,8 @@
+// matches the site's existing "blue" accent (see _contacts.scss's
+// $contacts-color-blue) — kept as its own token here since this partial
+// doesn't otherwise depend on _contacts.scss.
+$da-color-blue: rgb(4, 118, 184);
+
 .da {
   padding: 48px 0 80px;
 }
@@ -186,6 +191,11 @@
     color: $c-primary;
     margin: 0 0 16px;
   }
+
+  &__col--blue {
+    .da-combined__subtitle { color: $da-color-blue; }
+    .da-card__list li::before { border-color: $da-color-blue; }
+  }
 }
 
 // ─── Callout overlap ────────────────────────────────────────────────────────
@@ -218,6 +228,19 @@
     line-height: 1.5;
     color: $c-text;
     margin: 0;
+
+    // the WP theme's global button-ish `a` styling (display:block/flex,
+    // centered, padded pill shape) bleeds into plain inline links here —
+    // force them back to normal inline text.
+    a {
+      display: inline !important;
+      text-align: left !important;
+      padding: 0 !important;
+      margin: 0 !important;
+      background: none !important;
+      border-radius: 0 !important;
+      white-space: normal !important;
+    }
   }
 }
 

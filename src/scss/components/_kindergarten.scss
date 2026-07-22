@@ -35,7 +35,6 @@
 
 .day-plan {
   position: relative;
-  overflow: hidden;
   flex: 1 1 380px;
   // without this, flex items refuse to shrink below the content's own
   // min-content width (the "Режим ⋯ с 12.00 до 19.00" row) — on narrow
@@ -50,11 +49,9 @@
 
   &__cloud {
     position: absolute;
-    top: 50%;
-    left: 50%;
-    width: 112%;
-    height: 112%;
-    transform: translate(-50%, -50%);
+    inset: 0;
+    width: 100%;
+    height: 100%;
     z-index: 0;
   }
 
@@ -80,7 +77,9 @@
     gap: 8px;
     margin-bottom: 16px;
 
-    &:last-child { margin-bottom: 0; }
+    &:last-child {
+      margin-bottom: 0;
+    }
   }
 
   &__label {
@@ -95,7 +94,7 @@
     min-width: 16px;
     height: 0;
     margin-bottom: 5px;
-    border-bottom: 2px dotted rgba($c-text, .3);
+    border-bottom: 2px dotted rgba($c-text, 0.3);
   }
 
   &__value {
@@ -119,14 +118,32 @@
 
   &--full {
     .day-plan__title,
-    .day-plan__value { color: $c-primary; }
-    .day-plan__button { background: $c-primary; &:hover, &:focus { background: darken($c-primary, 8%); color: #fff; } }
+    .day-plan__value {
+      color: $c-primary;
+    }
+    .day-plan__button {
+      background: $c-primary;
+      &:hover,
+      &:focus {
+        background: darken($c-primary, 8%);
+        color: #fff;
+      }
+    }
   }
 
   &--half {
     .day-plan__title,
-    .day-plan__value { color: $c-navy; }
-    .day-plan__button { background: $c-navy; &:hover, &:focus { background: darken($c-navy, 8%); color: #fff; } }
+    .day-plan__value {
+      color: $c-navy;
+    }
+    .day-plan__button {
+      background: $c-navy;
+      &:hover,
+      &:focus {
+        background: darken($c-navy, 8%);
+        color: #fff;
+      }
+    }
   }
 }
 
@@ -137,7 +154,6 @@
   // matches the SVG's own inner fill — on very tall narrow (mobile) panels
   // the uniformly-scaled scallop artwork can't reach every edge without
   // distorting, so this shows through as the fallback instead of the page bg.
-  background-color: rgb(252, 247, 243);
   // full-bleed: the panel background must span the entire viewport width,
   // not just the (max-width-limited) .container it sits between — the
   // .container nested inside re-applies the normal page gutters so the
@@ -177,7 +193,7 @@
     line-height: 1.3;
     text-transform: uppercase;
     overflow-wrap: break-word;
-    margin: 0 0 40px;
+    margin: 48px 0 40px;
   }
 
   &__body {
@@ -200,10 +216,24 @@
 
   &__item {
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     gap: 20px;
 
-    & + & { margin-top: 24px; }
+    & + & {
+      margin-top: 20px;
+    }
+  }
+
+  &__num {
+    flex-shrink: 0;
+    min-width: 56px;
+    font-family: $font-family-heading;
+    font-weight: normal;
+    font-size: 62px;
+    line-height: 1;
+    color: $c-primary;
+    -webkit-text-stroke: 3px $c-primary;
+    -webkit-text-fill-color: #fff;
   }
 
   &__text {
@@ -211,7 +241,6 @@
     font-size: 24px;
     line-height: 1.4;
     color: $c-text;
-    padding-top: 6px;
   }
 }
 
@@ -228,7 +257,11 @@
   }
 
   &__body {
-    &::after { content: ''; display: table; clear: both; }
+    &::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
   }
 
   &__photo {
@@ -273,16 +306,32 @@
   // auto or the photo's box is forced to the old (now-stale) width value
   // as a height, leaving a blank gap below the actual image.
   .kg-intro__photo,
-  .kg-benefits__photo { flex: 0 0 auto; width: 260px; }
+  .kg-benefits__photo {
+    flex: 0 0 auto;
+    width: 260px;
+  }
 
-  .kg-benefits__item { text-align: left; }
+  .kg-benefits__item {
+    text-align: left;
+  }
 
-  .kg-panel__inner { padding: 56px 32px; }
+  .kg-benefits__num {
+    font-size: 44px;
+    min-width: 40px;
+  }
+
+  .kg-panel__inner {
+    padding: 56px 32px;
+  }
 
   .kg-benefits__heading,
-  .kg-about__heading { font-size: 28px; }
+  .kg-about__heading {
+    font-size: 28px;
+  }
 
-  .kg-cta { font-size: 24px; }
+  .kg-cta {
+    font-size: 24px;
+  }
 
   .kg-about__photo {
     float: none;
@@ -296,9 +345,13 @@
 @media (max-width: 767px) {
   .kg-intro__text,
   .kg-benefits__text,
-  .kg-about__text { font-size: 18px; }
+  .kg-about__text {
+    font-size: 18px;
+  }
 
-  .day-plan__content { padding: 32px 28px; }
+  .day-plan__content {
+    padding: 32px 28px;
+  }
 }
 
 // on narrow phones "Режим ⋯⋯⋯ с 12.00 до 19.00" no longer fits one line —
@@ -309,8 +362,12 @@
     align-items: flex-start;
   }
 
-  .day-plan__dots { display: none; }
+  .day-plan__dots {
+    display: none;
+  }
 
   .day-plan__label,
-  .day-plan__value { flex: 1 1 100%; }
+  .day-plan__value {
+    flex: 1 1 100%;
+  }
 }

@@ -1,0 +1,290 @@
+@font-face {
+  font-family: "LeFunFont" !important;
+  src: url("https://mamadar.ru/wp-content/themes/mamaDarTheme/fonts/LeFunFont.woff") format("woff"), url("https://mamadar.ru/wp-content/themes/mamaDarTheme/fonts/LeFunFont.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+.mamadar-shortstay *,
+.mamadar-shortstay *::before,
+.mamadar-shortstay *::after {
+  box-sizing: border-box;
+}
+
+.mamadar-shortstay {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 16px;
+  color: #2d2d2d;
+  background: #fff;
+}
+
+.mamadar-shortstay a {
+  color: #bf3572;
+  text-decoration: none;
+}
+.mamadar-shortstay a:hover,
+.mamadar-shortstay a:focus {
+  color: rgb(151, 42, 90);
+  text-decoration: none;
+}
+
+.mamadar-shortstay img {
+  max-width: 100%;
+  display: block;
+}
+
+.mamadar-shortstay img[width][height] {
+  height: auto;
+}
+
+.mamadar-shortstay .main-content {
+  min-height: 400px;
+}
+
+.mamadar-shortstay.nav-open {
+  overflow: hidden;
+}
+
+.mamadar-shortstay .svg-icon {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.mamadar-shortstay .text-accent--pink {
+  color: #bf3572;
+}
+.mamadar-shortstay .text-accent--navy {
+  color: #1b2a4a;
+}
+
+.mamadar-shortstay .panel-gallery {
+  position: relative;
+  padding-top: 40px;
+  margin-top: 8px;
+}
+.mamadar-shortstay .panel-gallery::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120px;
+  height: 4px;
+  border-radius: 2px;
+  background: #bf3572;
+}
+
+.mamadar-shortstay .num-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #bf3572;
+  border-radius: 50%;
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  font-size: 20px;
+  color: #bf3572;
+}
+
+.mamadar-shortstay .page-title {
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  font-size: 52px;
+  line-height: 1.12;
+  color: #bf3572;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  margin: 0 0 40px;
+}
+.mamadar-shortstay .page-title__accent {
+  color: #1b2a4a;
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+
+@media (max-width: 991px) {
+  .mamadar-shortstay .page-title {
+    font-size: 38px;
+  }
+}
+@media (max-width: 767px) {
+  .mamadar-shortstay .page-title {
+    font-size: 30px;
+  }
+}
+.mamadar-shortstay .container {
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+.mamadar-shortstay .container::before,
+.mamadar-shortstay .container::after {
+  display: table;
+  content: " ";
+}
+.mamadar-shortstay .container::after {
+  clear: both;
+}
+
+@media (min-width: 768px) {
+  .mamadar-shortstay .container {
+    width: 750px;
+  }
+}
+@media (min-width: 992px) {
+  .mamadar-shortstay .container {
+    width: 970px;
+  }
+}
+@media (min-width: 1200px) {
+  .mamadar-shortstay .container {
+    width: 1170px;
+  }
+}
+.mamadar-shortstay .ss {
+  padding: 48px 0 80px;
+}
+
+.mamadar-shortstay .ss-breadcrumbs {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 14px;
+  color: rgba(45, 45, 45, 0.55);
+  margin-bottom: 28px;
+}
+.mamadar-shortstay .ss-breadcrumbs__link {
+  color: inherit;
+}
+.mamadar-shortstay .ss-breadcrumbs__link:hover,
+.mamadar-shortstay .ss-breadcrumbs__link:focus {
+  color: #bf3572;
+}
+.mamadar-shortstay .ss-breadcrumbs__sep {
+  margin: 0 8px;
+}
+.mamadar-shortstay .ss-breadcrumbs__current {
+  color: #2d2d2d;
+}
+
+.mamadar-shortstay .ss-intro {
+  margin-bottom: 64px;
+}
+.mamadar-shortstay .ss-intro::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+.mamadar-shortstay .ss-intro__photo {
+  float: left;
+  width: 383px;
+  max-width: 45%;
+  margin: 0 40px 24px 0;
+}
+.mamadar-shortstay .ss-intro__text {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  line-height: 1.5;
+  color: #2d2d2d;
+  margin: 0;
+}
+.mamadar-shortstay .ss-intro__text--full {
+  clear: both;
+}
+
+.mamadar-shortstay .ss-features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 64px;
+}
+
+.mamadar-shortstay .ss-feature {
+  position: relative;
+  flex: 1 1 300px;
+  max-width: 388px;
+  aspect-ratio: 388/196;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.mamadar-shortstay .ss-feature__cloud {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.mamadar-shortstay .ss-feature__content {
+  position: relative;
+  z-index: 1;
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  line-height: 1.3;
+  color: #2d2d2d;
+  padding: 0 32px;
+}
+.mamadar-shortstay .ss-feature__label {
+  display: block;
+}
+.mamadar-shortstay .ss-feature__value {
+  display: block;
+  font-weight: 700;
+  color: #bf3572;
+}
+
+@media (max-width: 991px) {
+  .mamadar-shortstay .ss-intro__photo {
+    float: none;
+    display: block;
+    width: 260px;
+    max-width: 100%;
+    margin: 0 auto 24px;
+  }
+  .mamadar-shortstay .ss-features {
+    flex-direction: column;
+    align-items: center;
+  }
+  .mamadar-shortstay .ss-feature {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+}
+@media (max-width: 767px) {
+  .mamadar-shortstay .ss-intro__text {
+    font-size: 18px;
+  }
+}
+.mamadar-shortstay .gallery {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-bottom: 24px;
+}
+.mamadar-shortstay .gallery__item {
+  flex: 1 1 calc(25% - 18px);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.mamadar-shortstay .gallery__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.mamadar-shortstay .gallery::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 120px;
+  height: 4px;
+  border-radius: 2px;
+  background: #bf3572;
+}
+
+@media (max-width: 767px) {
+  .mamadar-shortstay .gallery__item {
+    flex: 1 1 calc(50% - 12px);
+  }
+}

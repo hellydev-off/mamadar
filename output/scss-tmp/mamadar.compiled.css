@@ -1,0 +1,345 @@
+@font-face {
+  font-family: "LeFunFont";
+  src: url("/fonts/lefunfont/LeFunFont.woff2") format("woff2"), url("/fonts/lefunfont/LeFunFont.woff") format("woff"), url("/fonts/lefunfont/LeFunFont.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 16px;
+  color: #2d2d2d;
+  background: #fff;
+}
+
+a {
+  color: #bf3572;
+  text-decoration: none;
+}
+a:hover, a:focus {
+  color: rgb(151.0778688525, 41.9221311475, 90.1721311475);
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+img[width][height] {
+  height: auto;
+}
+
+.main-content {
+  min-height: 400px;
+}
+
+body.nav-open {
+  overflow: hidden;
+}
+
+.svg-icon {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.text-accent--pink {
+  color: #bf3572;
+}
+.text-accent--navy {
+  color: #1b2a4a;
+}
+
+.panel-gallery {
+  position: relative;
+  padding-top: 40px;
+  margin-top: 8px;
+}
+.panel-gallery::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120px;
+  height: 4px;
+  border-radius: 2px;
+  background: #bf3572;
+}
+
+.num-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #bf3572;
+  border-radius: 50%;
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 20px;
+  color: #bf3572;
+}
+
+.page-title {
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 52px;
+  line-height: 1.12;
+  color: #bf3572;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  margin: 0 0 40px;
+}
+.page-title__accent {
+  color: #1b2a4a;
+}
+
+@media (max-width: 991px) {
+  .page-title {
+    font-size: 38px;
+  }
+}
+@media (max-width: 767px) {
+  .page-title {
+    font-size: 30px;
+  }
+}
+.container {
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+.container::before, .container::after {
+  display: table;
+  content: " ";
+}
+.container::after {
+  clear: both;
+}
+
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
+}
+.md {
+  padding: 48px 0 80px;
+}
+
+.md-intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  margin-bottom: 48px;
+}
+.md-intro__photo {
+  flex: 0 0 340px;
+  width: 340px;
+}
+.md-intro__text {
+  flex: 1 1 auto;
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  line-height: 1.5;
+  color: #2d2d2d;
+}
+.md-intro__text p {
+  margin: 0 0 20px;
+}
+.md-intro__text p:last-child {
+  margin-bottom: 0;
+}
+
+.md-story {
+  margin-bottom: 48px;
+}
+.md-story::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+.md-story__photo {
+  float: right;
+  width: 340px;
+  max-width: 45%;
+  margin: 0 0 24px 40px;
+}
+.md-story__text {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  line-height: 1.5;
+  color: #2d2d2d;
+  margin: 0 0 20px;
+}
+.md-story__text--full {
+  clear: both;
+  margin-bottom: 0;
+}
+
+.md-video {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 56px;
+}
+.md-video__side {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 auto;
+}
+.md-video__side--girl {
+  margin-right: -24px;
+}
+.md-video__side--boy {
+  margin-left: -24px;
+}
+.md-video__frame {
+  position: relative;
+  z-index: 0;
+  flex: 1 1 auto;
+  max-width: 704px;
+  border-radius: 24px;
+  overflow: hidden;
+}
+.md-video__frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.md-video__play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.md-video__play svg {
+  display: block;
+  width: 96px;
+  height: 96px;
+}
+
+@media (max-width: 991px) {
+  .md-intro {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .md-intro__photo {
+    flex: 0 0 auto;
+    width: 260px;
+  }
+  .md-video__side {
+    display: none;
+  }
+  .md-story__photo {
+    float: none;
+    display: block;
+    width: 260px;
+    max-width: 100%;
+    margin: 0 auto 20px;
+  }
+}
+@media (max-width: 767px) {
+  .md-intro__text,
+  .md-story__text {
+    font-size: 18px;
+  }
+}
+.cta-cloud {
+  position: relative;
+  margin: 24px 0 56px;
+}
+.cta-cloud__cloud {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.cta-cloud__label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 0;
+  padding: 0 24px;
+  text-align: center;
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  font-style: italic;
+  color: #2d2d2d;
+}
+.cta-cloud__heart {
+  flex-shrink: 0;
+}
+.cta-cloud__accent {
+  color: #bf3572;
+  font-weight: 700;
+  font-style: normal;
+  margin-right: 6px;
+}
+
+@media (max-width: 767px) {
+  .cta-cloud__label {
+    position: static;
+    padding: 16px;
+    font-size: 18px;
+  }
+  .cta-cloud__cloud {
+    display: none;
+  }
+}
+.gallery {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-bottom: 24px;
+}
+.gallery__item {
+  flex: 1 1 calc(25% - 18px);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.gallery__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.gallery::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 120px;
+  height: 4px;
+  border-radius: 2px;
+  background: #bf3572;
+}
+
+@media (max-width: 767px) {
+  .gallery__item {
+    flex: 1 1 calc(50% - 12px);
+  }
+}

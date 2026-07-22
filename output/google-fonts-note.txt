@@ -1,0 +1,15 @@
+Шрифт Nunito подключается с Google Fonts и НЕ встроен в HTML/CSS-блоки —
+подключите его отдельно на уровне темы WordPress (например через
+"Дополнительный код" / плагин для вставки в <head>, а не через блок
+"Произвольный HTML", который вставляется в <body>).
+
+Точный URL (тот же, что в src/twig/layouts/base.twig):
+https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,700&display=swap
+
+Плюс preconnect-хинты (опционально, для скорости загрузки):
+https://fonts.googleapis.com
+https://fonts.gstatic.com
+
+Используется на всех 8 конвертируемых страницах как основной font-family
+($font-family-base в _variables.scss) — без него весь текст откатится
+на системный sans-serif.

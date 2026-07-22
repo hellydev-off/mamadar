@@ -1,0 +1,109 @@
+Манифест файлов для загрузки в медиатеку WordPress.
+Плейсхолдер в HTML/CSS: {{WP_MEDIA_URL}} — после загрузки заменить на реальный URL
+конкретно ЭТОГО файла (см. риск дублей имён ниже).
+
+=== afterschool.html (Продленка) ===
+
+Картинки (src/images/afterschool/*):
+  {{WP_MEDIA_URL}}/child1.png  ←  src/images/afterschool/child1.png
+  {{WP_MEDIA_URL}}/video.png   ←  src/images/afterschool/video.png
+  {{WP_MEDIA_URL}}/girl.png    ←  src/images/afterschool/girl.png
+  {{WP_MEDIA_URL}}/men.png     ←  src/images/afterschool/men.png
+  {{WP_MEDIA_URL}}/dop1.png    ←  src/images/afterschool/dop1.png
+  {{WP_MEDIA_URL}}/dop2.png    ←  src/images/afterschool/dop2.png
+  {{WP_MEDIA_URL}}/dop3.png    ←  src/images/afterschool/dop3.png
+
+Шрифт LeFunFont (используется через @font-face в afterschool.css):
+  {{WP_MEDIA_URL}}/fonts/LeFunFont.woff2  ←  src/fonts/lefunfont/LeFunFont.woff2
+  {{WP_MEDIA_URL}}/fonts/LeFunFont.woff   ←  src/fonts/lefunfont/LeFunFont.woff
+  {{WP_MEDIA_URL}}/fonts/LeFunFont.ttf    ←  src/fonts/lefunfont/LeFunFont.ttf
+
+⚠️ РИСК ДУБЛЕЙ ИМЁН: в проекте много одинаковых имён файлов в разных папках
+(например child1.png встречается в src/images/, src/images/afterschool/,
+src/images/childrenside/, src/images/developmentalactivity/ — и это РАЗНЫЕ
+картинки). Если залить все страницы в общую медиатеку разом, WordPress
+переименует повторы (child1-1.png, child1-2.png...) и плейсхолдер
+{{WP_MEDIA_URL}}/child1.png станет неоднозначным между страницами.
+
+Рекомендация: обрабатывать страницы по одной — сразу после загрузки картинок
+конкретной страницы в медиатеку подставлять их реальные URL в HTML/CSS этой
+страницы, не дожидаясь загрузки картинок остальных 7 страниц.
+
+Для остальных 7 страниц (ниже) плейсхолдеры уже сделаны с префиксом
+"<страница>-<папка-источник>-<имя_файла>", коллизий внутри и между
+страницами нет (проверено скриптом).
+
+=== shortstay.html (Кратковременное пребывание) ===
+  {{WP_MEDIA_URL}}/shortstay-shortstay-girls.png    <-  src/images/shortstay/girls.png
+  {{WP_MEDIA_URL}}/shortstay-shortstay-slide-1.png  <-  src/images/shortstay/slide-1.png
+  {{WP_MEDIA_URL}}/shortstay-shortstay-slide-2.png  <-  src/images/shortstay/slide-2.png
+  {{WP_MEDIA_URL}}/shortstay-shortstay-slide-3.png  <-  src/images/shortstay/slide-3.png
+  {{WP_MEDIA_URL}}/shortstay-shortstay-slide-4.png  <-  src/images/shortstay/slide-4.png
+
+=== electives.html (Факультативы) ===
+  {{WP_MEDIA_URL}}/electives-childrencourses-izo.png       <-  src/images/childrencourses/izo.png
+  {{WP_MEDIA_URL}}/electives-childrencourses-english.png   <-  src/images/childrencourses/english.png
+  {{WP_MEDIA_URL}}/electives-childrencourses-robotics.png  <-  src/images/childrencourses/robotics.png
+  {{WP_MEDIA_URL}}/electives-childrencourses-logoped.png   <-  src/images/childrencourses/logoped.png
+  {{WP_MEDIA_URL}}/electives-one-slide-1.png    <-  src/images/childrencourses/sliders/one/slide-1.png
+  {{WP_MEDIA_URL}}/electives-one-slide-2.png    <-  src/images/childrencourses/sliders/one/slide-2.png
+  {{WP_MEDIA_URL}}/electives-one-slide-3.png    <-  src/images/childrencourses/sliders/one/slide-3.png
+  {{WP_MEDIA_URL}}/electives-one-slide-4.png    <-  src/images/childrencourses/sliders/one/slide-4.png
+  {{WP_MEDIA_URL}}/electives-two-slide-1.png    <-  src/images/childrencourses/sliders/two/slide-1.png
+  {{WP_MEDIA_URL}}/electives-two-slide-2.png    <-  src/images/childrencourses/sliders/two/slide-2.png
+  {{WP_MEDIA_URL}}/electives-two-slide-3.png    <-  src/images/childrencourses/sliders/two/slide-3.png
+  {{WP_MEDIA_URL}}/electives-two-slide-4.png    <-  src/images/childrencourses/sliders/two/slide-4.png
+  {{WP_MEDIA_URL}}/electives-three-slide-1.png  <-  src/images/childrencourses/sliders/three/slide-1.png
+  {{WP_MEDIA_URL}}/electives-three-slide-2.png  <-  src/images/childrencourses/sliders/three/slide-2.png
+  {{WP_MEDIA_URL}}/electives-three-slide-3.png  <-  src/images/childrencourses/sliders/three/slide-3.png
+  {{WP_MEDIA_URL}}/electives-three-slide-4.png  <-  src/images/childrencourses/sliders/three/slide-4.png
+
+=== kindergarten.html (Детский сад-ясли) ===
+  {{WP_MEDIA_URL}}/kindergarten-childrenside-child1.png  <-  src/images/childrenside/child1.png
+  {{WP_MEDIA_URL}}/kindergarten-childrenside-child2.png  <-  src/images/childrenside/child2.png
+  {{WP_MEDIA_URL}}/kindergarten-childrenside-men.png     <-  src/images/childrenside/men.png
+  {{WP_MEDIA_URL}}/kindergarten-one-slide-1.png  <-  src/images/childrencourses/sliders/one/slide-1.png
+  {{WP_MEDIA_URL}}/kindergarten-one-slide-2.png  <-  src/images/childrencourses/sliders/one/slide-2.png
+  {{WP_MEDIA_URL}}/kindergarten-one-slide-3.png  <-  src/images/childrencourses/sliders/one/slide-3.png
+  {{WP_MEDIA_URL}}/kindergarten-one-slide-4.png  <-  src/images/childrencourses/sliders/one/slide-4.png
+  (те же 4 файла sliders/one, что и на electives/developmental-activities/
+  speech-therapist — физически один и тот же слайдер переиспользуется на
+  4 страницах; можно один раз загрузить и переиспользовать реальный URL
+  для всех 4 плейсхолдеров, если не хотите грузить 4 копии)
+
+=== developmental-activities.html (Развивающие занятия) ===
+  {{WP_MEDIA_URL}}/developmental-activities-developmentalactivity-childrensmain.png <- src/images/developmentalactivity/childrensmain.png
+  {{WP_MEDIA_URL}}/developmental-activities-developmentalactivity-child1.png <- src/images/developmentalactivity/child1.png
+  {{WP_MEDIA_URL}}/developmental-activities-developmentalactivity-child2.png <- src/images/developmentalactivity/child2.png
+  {{WP_MEDIA_URL}}/developmental-activities-developmentalactivity-child3.png <- src/images/developmentalactivity/child3.png
+  {{WP_MEDIA_URL}}/developmental-activities-developmentalactivity-child4.png <- src/images/developmentalactivity/child4.png
+  {{WP_MEDIA_URL}}/developmental-activities-developmentalactivity-child5.png <- src/images/developmentalactivity/child5.png
+  {{WP_MEDIA_URL}}/developmental-activities-one-slide-1.png  <-  src/images/childrencourses/sliders/one/slide-1.png
+  {{WP_MEDIA_URL}}/developmental-activities-one-slide-2.png  <-  src/images/childrencourses/sliders/one/slide-2.png
+  {{WP_MEDIA_URL}}/developmental-activities-one-slide-3.png  <-  src/images/childrencourses/sliders/one/slide-3.png
+  {{WP_MEDIA_URL}}/developmental-activities-one-slide-4.png  <-  src/images/childrencourses/sliders/one/slide-4.png
+
+=== speech-therapist.html (Логопед) ===
+  {{WP_MEDIA_URL}}/speech-therapist-sessiontherapist-family.png  <-  src/images/sessiontherapist/family.png
+  {{WP_MEDIA_URL}}/speech-therapist-sessiontherapist-girls.png   <-  src/images/sessiontherapist/girls.png
+  {{WP_MEDIA_URL}}/speech-therapist-one-slide-1.png  <-  src/images/childrencourses/sliders/one/slide-1.png
+  {{WP_MEDIA_URL}}/speech-therapist-one-slide-2.png  <-  src/images/childrencourses/sliders/one/slide-2.png
+  {{WP_MEDIA_URL}}/speech-therapist-one-slide-3.png  <-  src/images/childrencourses/sliders/one/slide-3.png
+  {{WP_MEDIA_URL}}/speech-therapist-one-slide-4.png  <-  src/images/childrencourses/sliders/one/slide-4.png
+
+=== contacts.html (Контакты) ===
+  Локальных картинок нет. На странице 2 карты — встроены как <iframe
+  src="https://yandex.ru/map-widget/..."> с абсолютным внешним URL,
+  ничего заменять/загружать не нужно, будут работать в WP как есть.
+
+=== mamadar.html (Давайте познакомимся) ===
+  {{WP_MEDIA_URL}}/mamadar-mamadar-family.png  <-  src/images/mamadar/family.png
+  {{WP_MEDIA_URL}}/mamadar-mamadar-child.png   <-  src/images/mamadar/child.png
+  {{WP_MEDIA_URL}}/mamadar-mamadar-girl.png    <-  src/images/mamadar/girl.png
+  {{WP_MEDIA_URL}}/mamadar-mamadar-video.png   <-  src/images/mamadar/video.png
+  {{WP_MEDIA_URL}}/mamadar-mamadar-boy.png     <-  src/images/mamadar/boy.png
+  {{WP_MEDIA_URL}}/mamadar-shortstay-slide-1.png  <-  src/images/shortstay/slide-1.png
+  {{WP_MEDIA_URL}}/mamadar-shortstay-slide-2.png  <-  src/images/shortstay/slide-2.png
+  {{WP_MEDIA_URL}}/mamadar-shortstay-slide-3.png  <-  src/images/shortstay/slide-3.png
+  {{WP_MEDIA_URL}}/mamadar-shortstay-slide-4.png  <-  src/images/shortstay/slide-4.png
+  (те же 4 файла, что и в галерее shortstay.html — переиспользуются)

@@ -1,0 +1,303 @@
+@font-face {
+  font-family: "LeFunFont" !important;
+  src: url("https://mamadar.ru/wp-content/themes/mamaDarTheme/fonts/LeFunFont.woff") format("woff"), url("https://mamadar.ru/wp-content/themes/mamaDarTheme/fonts/LeFunFont.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+.mamadar-electives *,
+.mamadar-electives *::before,
+.mamadar-electives *::after {
+  box-sizing: border-box;
+}
+
+.mamadar-electives {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 16px;
+  color: #2d2d2d;
+  background: #fff;
+}
+
+.mamadar-electives a {
+  color: #bf3572;
+  text-decoration: none;
+}
+.mamadar-electives a:hover,
+.mamadar-electives a:focus {
+  color: rgb(151, 42, 90);
+  text-decoration: none;
+}
+
+.mamadar-electives img {
+  max-width: 100%;
+  display: block;
+}
+
+.mamadar-electives img[width][height] {
+  height: auto;
+}
+
+.mamadar-electives .main-content {
+  min-height: 400px;
+}
+
+.mamadar-electives.nav-open {
+  overflow: hidden;
+}
+
+.mamadar-electives .svg-icon {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.mamadar-electives .text-accent--pink {
+  color: #bf3572;
+}
+.mamadar-electives .text-accent--navy {
+  color: #1b2a4a;
+}
+
+.mamadar-electives .panel-gallery {
+  position: relative;
+  padding-top: 40px;
+  margin-top: 8px;
+}
+.mamadar-electives .panel-gallery::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120px;
+  height: 4px;
+  border-radius: 2px;
+  background: #bf3572;
+}
+
+.mamadar-electives .num-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #bf3572;
+  border-radius: 50%;
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  font-size: 20px;
+  color: #bf3572;
+}
+
+.mamadar-electives .page-title {
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  font-size: 52px;
+  line-height: 1.12;
+  color: #bf3572;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  margin: 0 0 40px;
+}
+.mamadar-electives .page-title__accent {
+  color: #1b2a4a;
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+
+@media (max-width: 991px) {
+  .mamadar-electives .page-title {
+    font-size: 38px;
+  }
+}
+@media (max-width: 767px) {
+  .mamadar-electives .page-title {
+    font-size: 30px;
+  }
+}
+.mamadar-electives .container {
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+.mamadar-electives .container::before,
+.mamadar-electives .container::after {
+  display: table;
+  content: " ";
+}
+.mamadar-electives .container::after {
+  clear: both;
+}
+
+@media (min-width: 768px) {
+  .mamadar-electives .container {
+    width: 750px;
+  }
+}
+@media (min-width: 992px) {
+  .mamadar-electives .container {
+    width: 970px;
+  }
+}
+@media (min-width: 1200px) {
+  .mamadar-electives .container {
+    width: 1170px;
+  }
+}
+.mamadar-electives .electives {
+  padding: 48px 0 80px;
+}
+
+.mamadar-electives .course + .course {
+  margin-top: 40px;
+  padding-top: 40px;
+  position: relative;
+}
+.mamadar-electives .course + .course::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120px;
+  height: 4px;
+  border-radius: 2px;
+  background: #bf3572;
+}
+.mamadar-electives .course__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+.mamadar-electives .course__photo {
+  flex: 0 0 366px;
+  width: 366px;
+}
+.mamadar-electives .course__content {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding-top: 8px;
+}
+.mamadar-electives .course__title {
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  font-weight: normal;
+  font-size: 42px;
+  line-height: 1.2;
+  color: #1b2a4a;
+  overflow-wrap: break-word;
+  margin: 0 0 24px;
+}
+.mamadar-electives .course__row + .course__row {
+  margin-top: 20px;
+}
+.mamadar-electives .course__row--numbered {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.mamadar-electives .course__stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 40px;
+}
+.mamadar-electives .course__stats--wide {
+  flex-direction: column;
+  gap: 8px;
+}
+.mamadar-electives .course__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.mamadar-electives .course__stat--wide {
+  flex-direction: row;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.mamadar-electives .course__stat-label {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  color: rgba(45, 45, 45, 0.55);
+}
+.mamadar-electives .course__stat-value {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #bf3572;
+  line-height: 1.35;
+}
+.mamadar-electives .course__button {
+  display: inline-block;
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #bf3572;
+  background: rgba(191, 53, 114, 0.12);
+  border-radius: 999px;
+  padding: 18px 40px;
+  margin-top: 24px;
+}
+.mamadar-electives .course__button:hover,
+.mamadar-electives .course__button:focus {
+  background: rgba(191, 53, 114, 0.2);
+  color: #bf3572;
+}
+
+@media (max-width: 991px) {
+  .mamadar-electives .course__head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .mamadar-electives .course__photo {
+    flex: 0 0 auto;
+    width: 260px;
+  }
+  .mamadar-electives .course__title {
+    font-size: 30px;
+  }
+  .mamadar-electives .course__row--numbered {
+    justify-content: center;
+  }
+  .mamadar-electives .course__stats {
+    justify-content: center;
+  }
+}
+@media (max-width: 767px) {
+  .mamadar-electives .course__stat-label,
+.mamadar-electives .course__stat-value {
+    font-size: 18px;
+  }
+}
+.mamadar-electives .gallery {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-bottom: 24px;
+}
+.mamadar-electives .gallery__item {
+  flex: 1 1 calc(25% - 18px);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.mamadar-electives .gallery__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.mamadar-electives .gallery::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 120px;
+  height: 4px;
+  border-radius: 2px;
+  background: #bf3572;
+}
+
+@media (max-width: 767px) {
+  .mamadar-electives .gallery__item {
+    flex: 1 1 calc(50% - 12px);
+  }
+}

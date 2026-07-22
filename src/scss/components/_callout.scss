@@ -22,10 +22,33 @@
     flex: 0 0 56px;
     width: 56px;
     height: 56px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 1px solid rgb(220, 49, 125);
+    box-sizing: border-box;
+
+    &-mark {
+      display: inline-block;
+      font-family: $font-family-heading;
+      font-weight: normal;
+      font-size: 46px;
+      line-height: 1;
+      color: rgb(220, 49, 125);
+      -webkit-text-stroke: 2px rgb(220, 49, 125);
+      -webkit-text-fill-color: #fff;
+
+      // the glyph's ink sits noticeably above the font's own line-box
+      // center (LeFunFont's vertical metrics), so flex-centering the box
+      // alone leaves it riding high in the circle — nudge just the glyph
+      // down, independent of the circle border, to sit visually centered.
+      transform: translateY(7px);
+    }
   }
 
   &__text {
-    font-family: $font-family-base;
+    font-family: $font-family-base !important;
     font-size: 20px;
     line-height: 1.45;
     color: $c-text;

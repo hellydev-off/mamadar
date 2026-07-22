@@ -1,0 +1,299 @@
+@font-face {
+  font-family: "LeFunFont";
+  src: url("/fonts/lefunfont/LeFunFont.woff2") format("woff2"), url("/fonts/lefunfont/LeFunFont.woff") format("woff"), url("/fonts/lefunfont/LeFunFont.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 16px;
+  color: #2d2d2d;
+  background: #fff;
+}
+
+a {
+  color: #bf3572;
+  text-decoration: none;
+}
+a:hover, a:focus {
+  color: rgb(151.0778688525, 41.9221311475, 90.1721311475);
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+img[width][height] {
+  height: auto;
+}
+
+.main-content {
+  min-height: 400px;
+}
+
+body.nav-open {
+  overflow: hidden;
+}
+
+.svg-icon {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.text-accent--pink {
+  color: #bf3572;
+}
+.text-accent--navy {
+  color: #1b2a4a;
+}
+
+.panel-gallery {
+  position: relative;
+  padding-top: 40px;
+  margin-top: 8px;
+}
+.panel-gallery::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120px;
+  height: 4px;
+  border-radius: 2px;
+  background: #bf3572;
+}
+
+.num-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #bf3572;
+  border-radius: 50%;
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 20px;
+  color: #bf3572;
+}
+
+.page-title {
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 52px;
+  line-height: 1.12;
+  color: #bf3572;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  margin: 0 0 40px;
+}
+.page-title__accent {
+  color: #1b2a4a;
+}
+
+@media (max-width: 991px) {
+  .page-title {
+    font-size: 38px;
+  }
+}
+@media (max-width: 767px) {
+  .page-title {
+    font-size: 30px;
+  }
+}
+.container {
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+.container::before, .container::after {
+  display: table;
+  content: " ";
+}
+.container::after {
+  clear: both;
+}
+
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
+}
+.electives {
+  padding: 48px 0 80px;
+}
+
+.course + .course {
+  margin-top: 40px;
+  padding-top: 40px;
+  position: relative;
+}
+.course + .course::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120px;
+  height: 4px;
+  border-radius: 2px;
+  background: #bf3572;
+}
+.course__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+.course__photo {
+  flex: 0 0 366px;
+  width: 366px;
+}
+.course__content {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding-top: 8px;
+}
+.course__title {
+  font-family: "LeFunFont", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-weight: normal;
+  font-size: 42px;
+  line-height: 1.2;
+  color: #1b2a4a;
+  overflow-wrap: break-word;
+  margin: 0 0 24px;
+}
+.course__row + .course__row {
+  margin-top: 20px;
+}
+.course__row--numbered {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.course__stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 40px;
+}
+.course__stats--wide {
+  flex-direction: column;
+  gap: 8px;
+}
+.course__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.course__stat--wide {
+  flex-direction: row;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.course__stat-label {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  color: rgba(45, 45, 45, 0.55);
+}
+.course__stat-value {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #bf3572;
+  line-height: 1.35;
+}
+.course__button {
+  display: inline-block;
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #bf3572;
+  background: rgba(191, 53, 114, 0.12);
+  border-radius: 999px;
+  padding: 18px 40px;
+  margin-top: 24px;
+}
+.course__button:hover, .course__button:focus {
+  background: rgba(191, 53, 114, 0.2);
+  color: #bf3572;
+}
+
+@media (max-width: 991px) {
+  .course__head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .course__photo {
+    flex: 0 0 auto;
+    width: 260px;
+  }
+  .course__title {
+    font-size: 30px;
+  }
+  .course__row--numbered {
+    justify-content: center;
+  }
+  .course__stats {
+    justify-content: center;
+  }
+}
+@media (max-width: 767px) {
+  .course__stat-label,
+  .course__stat-value {
+    font-size: 18px;
+  }
+}
+.gallery {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-bottom: 24px;
+}
+.gallery__item {
+  flex: 1 1 calc(25% - 18px);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.gallery__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.gallery::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 120px;
+  height: 4px;
+  border-radius: 2px;
+  background: #bf3572;
+}
+
+@media (max-width: 767px) {
+  .gallery__item {
+    flex: 1 1 calc(50% - 12px);
+  }
+}
